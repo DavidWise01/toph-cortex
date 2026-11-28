@@ -1,0 +1,5 @@
+# HJC-053 — Isolated witness processes
+
+ROOT0 · .dlw
+
+Actual local Node execution custody.mjs: verified three mounted HJC-052 observation signatures and matching head 146188dd9cc93a3181aeafc8e898534222b6dd7f43d9ca28e370c353996f9b64. Three subprocess-generated Ed25519 identities, separate temporary directories mode 0700 and key files mode 0600. Fresh 256-bit random challenges bound to domain, signer identity, version and head. 19/19 expected outcomes: 2 MATCH_ONLY, 1 REPLAY, 16 HOLD. Missing, duplicate, invalid signature, stale and forked observations tested at each of three roots; old response against fresh challenge held. Parent orchestrator initializes and modifies state for fault injection; same OS user can access all stores, so no enforced administrative separation or read-only Hotel authority. Consumed challenge cache volatile; no external freshness, real independent custody or durable replay protection. Temporary private stores removed after run. Public evidence retained locally. HJC-039 remains HOLD. Native Rust unavailable; Pages not updated. Next least-privilege witness accounts and durable challenge journal. Report only.
