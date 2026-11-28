@@ -1,0 +1,5 @@
+# HJC-049 — Signed ancestry and anti-rollback
+
+ROOT0 · .dlw
+
+Executed Node v22.16.0 sign.mjs against actual HJC-047 operator manifests, all three pinned SHA256 values checked. Ed25519 ephemeral test signer; signed canonical JSON array [domain,keyId,version,capacity,operatorHash,parentEnvelopeHash]. Sequential activation requires exact next version and current parent hash. Historical verification does not activate. 31/31 expected outcomes: 24 rejected activations, three accepted sequential activations, three accepted historical verification calls, one successful negative control demonstrating rollback after resetting volatile highwater. Every rejected activation leaves state unchanged. Final pre-reset version 3, head 98efcfc431b44780d50326731b9c65df1eda8cc1edb310edc8f3043ce3a0eda2; test key ID 49ff3501a6618dbc6f050be88dad4fb6ab5841662ab1d481394e2aa21ae7cbbe. Private key not exported. Local test signer not external authority; no durable atomic storage, production trust root, or independent witness. Global anti-rollback HOLD. No Rust or Pages deployment. HJC-039 remains HOLD. Next durable highwater and reset/fork fault injection. Append-only report.
