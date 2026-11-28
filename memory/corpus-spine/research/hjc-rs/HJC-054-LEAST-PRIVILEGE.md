@@ -1,0 +1,5 @@
+# HJC-054 — Least privilege witness custody
+
+ROOT0 .dlw
+
+Executed Python cryptography and Unix subprocess UID/GID separation, UIDs 31001-31003 witnesses and 31004 Hotel, empty supplementary groups. Reverified three mounted HJC-053 signatures. 26/26 assertions passed: 18 actual PermissionError read/write denials (Hotel and peers), 3 valid signed observations, 5 challenge journal tests (first consume, fresh subprocess replay, fresh consume, missing journal fail closed, privileged deletion negative control). Journal uses exclusive creation O_EXCL/O_NOFOLLOW and file/directory fsync. Head 146188dd9cc93a3181aeafc8e898534222b6dd7f43d9ca28e370c353996f9b64. Shared privileged administrator retains access; Hotel owns its journal, so deletion/rollback protection not enforced. Fresh subprocess tests not power failure tests. No independent administrative custody or external freshness. Temporary key stores removed. Python source and results local; GitHub report only. Rust and Pages not updated. HJC-039 remains HOLD. Next separate journal writer identity and append-only service interface, test concurrent consumption and privileged rollback controls.
