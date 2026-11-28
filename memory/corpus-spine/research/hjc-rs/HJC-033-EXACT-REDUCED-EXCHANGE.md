@@ -1,0 +1,5 @@
+# HJC-033 — Exact reduced exchange
+
+ROOT0 · .dlw
+
+Executed local NumPy reduced.py: ten radii 2,4,6,8,10,16,32,64,128,256; 721 angles each, 7210 full/reduced state comparisons, 40 assertions passed. Basis columns are AB/CD singlet product and (triplet+ triplet- + triplet- triplet+ - triplet0 triplet0)/sqrt(3). For A=1,B=b/a,C=r/a, reduced H=[[-3A/2,sqrt(3)(B-C)/2],[sqrt(3)(B-C)/2,A/2-B-C]]. Projection and invariant-subspace identities checked. Gap D=sqrt((2A-B-C)^2+3(B-C)^2). Fidelity F=1-3(B-C)^2/D^2 sin^2(D theta/2). Max state discrepancy 1.2622685304607576e-14, max fidelity discrepancy 1.099120794378905e-14. N=257/513 predicted 720-degree fidelity .9982152057971039/.9995509289807624. These larger lattices were not enumerated; exchange coefficients derived analytically. Reduction exact for isotropic four-spin Hamiltonian within total-spin-zero subspace only. No dynamic gravity or directional anisotropy qualification. Phase V 1/8. Next infinite-resolution limit and convergence rate. Rust and Pages not verified. Append only.
