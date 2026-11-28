@@ -1,0 +1,5 @@
+# HJC-062 — Bounded temporal transport
+
+ROOT0 · .dlw
+
+Actual Python transport.py execution: 19/19 assertions. Unix socket peer UID 31004, service UID 31005; reuses HJC-060 hardened transaction component. 4096-byte accepted ceiling, reads up to 512 bytes and one overflow sentinel, absolute 0.4-second receive deadline, EOF framing requires client half-close. Oversize, boundary malformed, partial, double, empty, invalid UTF8, fault switch, stall, drip, and three unauthorized UID cases refused with unchanged state. Fragmented valid request consumed; full signed evidence and original prefix preserved; exact HJC-058 head 7aa050674e7d34c504554cec4acf0396ddac2f6bc9dafee3e0871ebeae7f2bfe; replay refused before and after restart; original historical bytes unchanged. Single serialized listener; deadline starts after accept, no queue fairness/load qualification, historical signed fixtures not fresh issuance. Temporary database removed. No Rust or Pages update, no external independent custody. HJC-039 HOLD. Next concurrent transport pressure and admission fairness. Report only.
