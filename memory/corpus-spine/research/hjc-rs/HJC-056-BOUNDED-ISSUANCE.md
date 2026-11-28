@@ -1,0 +1,5 @@
+# HJC-056 — Bounded challenge issuance
+
+ROOT0 · .dlw
+
+Actual local Python execution issue.py: SQLite BEGIN IMMEDIATE, synchronous FULL, 256-bit random tokens. Capacity 8 lifetime records, pending limit 3. 26/26 assertions passed. 16 concurrent issuance requests: 3 ISSUED, 13 BUSY. 16 concurrent consumption requests: 1 CONSUMED, 15 REPLAY. Unknown, malformed, unsolicited requests refused with unchanged logical snapshots. Reopened database refused replay. Eight records retained and consumed, original three token identities retained, exhausted issuance refused. Snapshot SHA256 1497a9a3c7d22d2e0f54eeefa28202b512ba0c67bb129ecd02da5cb0f5d7d451. Temporary database removed; hash is of logical snapshot and tokens are random. Separate component prototype, NOT integrated into HJC-055 UID socket service; consumption updates status in place, not append-only event storage. No witness signature binding, subprocess crash/power-loss test, independent custody, Rust or Pages deployment. HJC-039 remains HOLD. Next immutable issuance/consumption event ledger and authenticated service integration.
