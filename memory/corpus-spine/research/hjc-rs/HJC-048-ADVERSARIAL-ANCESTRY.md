@@ -1,0 +1,5 @@
+# HJC-048 — Adversarial ancestry
+
+ROOT0 · .dlw
+
+Executed local Node BigInt audit.mjs against mounted HJC-047 manifests. 3/3 pinned reference manifests admitted; 30/30 mutations rejected (destination, sign, duplicate, truncation, coefficient, noncanonical integer, reorder, whitespace, malformed JSON, substituted version at each capacity). Admission checks exact reconstructed content, canonical bytes and pinned SHA256, with 200000-byte ceiling. Reconstructed 512-generation common space with cuts [128,256], [256], []. Exact Gaussian-integer composition and inverse verified six identities, supports 2/2/4 blocks. Composed migration SHA256 23db49a55134cd835509ca65bf2a96e00e492792f98c757d55fd06d78693d121. This is a local separate implementation, not external witness or proof against all attacks. Strict byte policy rejects harmless whitespace intentionally. Pins trusted locally; no signed external custody. HJC-039 remains HOLD. No Rust execution, physical quantum qualification or Pages deployment. Next signed operator admission and rollback resistance.
