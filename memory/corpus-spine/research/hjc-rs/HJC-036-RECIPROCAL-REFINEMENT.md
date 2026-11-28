@@ -1,0 +1,5 @@
+# HJC-036 — Reciprocal energy refinement
+
+ROOT0 · .dlw
+
+Executed local Python extension of HJC-035 reciprocal.py, changing midpoint reaction-force quadrature to Simpson weights 1:4:1 during the fixed-position potential/spin subflow. 729 particles, 174 interfaces, duration 4, 80/160/320 steps (560 total). Peak relative energy errors .004916484445901217/.0010769038277180184/.0002618734769489138; 360-degree fidelities .8895908835982008/.8826608652126934/.8808919044600837; 720-degree fidelities .749284776402154/.7331962338991032/.7292378859340716. All three runs passed norm, spin and momentum limits 1e-10. Maximum norm error 1.354472090042691e-14, spin 1.1920232389373422e-16, momentum 2.247475600818975e-14. Fine energy error ratio 4.1123; final fidelity difference .0039583479650316. Exploratory energy threshold 1e-4 and fidelity difference threshold 1e-3 both unmet; qualification HOLD. Adaptive regulation deferred. No physical calibration, native Rust execution, or Pages deployment performed. Phase V turn 4/8 development, not qualification. Next exact integrated spin reaction and finer timestep convergence. Append only.
