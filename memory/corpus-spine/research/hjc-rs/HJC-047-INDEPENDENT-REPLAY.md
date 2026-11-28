@@ -1,0 +1,5 @@
+# HJC-047 — Independent symbolic replay
+
+ROOT0 · .dlw
+
+Executed Node v22.16.0 JavaScript BigInt reconstruction using fast doubling and closed form D=F(2n+2), C=(-1)^(n-1). Compared against mounted HJC-046 Python manifests only after construction. 2688 assertions passed, including exact bytes, permutation uniqueness, independent dot/cross identities, reverse coefficients and three sign mutation controls. Capacity 128: 256 blocks, 10286 bytes, SHA256 c170b729796c7b412f79a4fc545ec5524634b1de602da6cc2f4b2f43ab74e355. Capacity 256: 512 blocks, 34378 bytes, SHA256 f55b182b2017200c3309fb5c6a8503f7d7c202bc98312c6cfccc27b4d3d6e37f. Capacity 512: 1024 blocks, 123676 bytes, SHA256 78bb237fd9ce4187ed7d85151ca5afb11ddd1db33eff29d32c3bab7ab70aa9aa. All byte-identical. Algorithmically separate implementation, same execution environment and shared specification, not independent external witness. Rust compiler unavailable. No Pages deployment or physical quantum experiment. Migration composition not independently rerun this turn. HJC-039 remains HOLD. Next independent exact migration composition and adversarial manifest admission.
