@@ -1,0 +1,5 @@
+# HJC-042 — Quantum Chrome unitary memory
+
+ROOT0 · .dlw
+
+Actual local NumPy execution: 128 generation labels, 256-dimensional combined Hilbert space (7 register qubits + 1 amplitude qubit). Construct block permutation U with SO(2) rotations from exact Fibonacci integer cross/dot, including explicit cyclic reset from generation 128 to 1. 578 assertions passed: 512 per-block mapping/reversal/orthogonality/invariant tests, 64 random complex-state tests over 32 seeded vectors, full operator unitarity and cycle closure. Infinity-norm unitarity residual 2.2359173896997607e-16; max random complex-state reversal norm 6.304651947288221e-17; cycle infinity-norm residual 7.337220381730707e-16. 42 distinct binary64 amplitude pairs among 128 exact integer pairs using the tested normalization. Register labels retain orthogonality. Cyclic reset is not indefinite Fibonacci inheritance; register is a model label, not an independent witness. No physical quantum execution, Rust qualification or Pages deployment. HJC-039 remains HOLD. Next nonwrapping reversible integer register and explicit overflow boundary. Report only, append only.
