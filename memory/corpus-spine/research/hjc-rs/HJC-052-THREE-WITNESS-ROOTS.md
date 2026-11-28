@@ -1,0 +1,5 @@
+# HJC-052 — Three witness roots
+
+ROOT0 · .dlw
+
+Executed Node roots.mjs against mounted HJC-051 evidence.json. Verified three historical operator signatures, parent links, versions and competing fork signature/shared parent. Recovered head 146188dd9cc93a3181aeafc8e898534222b6dd7f43d9ca28e370c353996f9b64. Three newly generated Ed25519 identities, signed observation body binds domain, identity, fixed test challenge, version and head. 25/25 expected outcomes: 21 HOLD, two normal MATCH_ONLY, two joint-compromise MATCH_ONLY negative controls. Each root individually missing, stale, forked, duplicated, invalid signature, old challenge; two-fork majority refused; local stale/fork refused. No majority selection or activation. Keys share process and custody; fixed challenge is not production freshness. No durable independent stores or external witnesses. Local chain candidates in tests are preverified fixtures, not arbitrary untrusted inputs. Rust unavailable; Pages not deployed. HJC-039 remains HOLD. Next phase: isolated witness custody and fresh challenge evidence; stop this qualification phase at witness boundary. Append-only report.
