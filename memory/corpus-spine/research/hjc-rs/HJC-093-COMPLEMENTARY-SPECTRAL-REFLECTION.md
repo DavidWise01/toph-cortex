@@ -1,0 +1,5 @@
+# HJC-093 — Complementary spectral reflection
+
+.dlw
+
+Executed Python reflection.py against HJC091 retained 53 rows (SHA256 75259354a7c5751b3f66d9652a8b31ddaa9ea77f069a20aa08193b80e38c2ad9). Exact Fraction enumeration of 1431 unordered pairs including self-pairs. Since integer slope sum cannot equal 806/175, all reflection roots rational, hence no exact match at irrational Fibonacci limit. Five interior roots and pair counts: 16007/58368:2, 4941/17984:4, 3757/13568:10, 2167/7808:8 (one self), 10057/35968:2. At limit 30 below-mean modes (12030 vertices), 23 above (11070 vertices). Numerical weighted cubic contributions -0.0003022649411734084 and +0.00032414493490271395, sum 0.000021879993729305533 agrees with HJC092 within 1e-15. Original HJC091 bytes unchanged. Reflection about uniform-vertex mean chosen; cubic split floating point, rational root enumeration exact. No independent replay, Rust compilation or Pages update performed. Simulation only. Next symmetrized measure and odd/even moment decomposition.
