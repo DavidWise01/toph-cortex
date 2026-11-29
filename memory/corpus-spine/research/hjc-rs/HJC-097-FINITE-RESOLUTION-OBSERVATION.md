@@ -1,0 +1,5 @@
+# HJC-097 — Finite-resolution observation
+
+.dlw
+
+Executed detector.py using Python Fraction arithmetic and retained HJC091 rows. 2360 assertions passed; seven spectral positions (five reflection roots, 5/18 control, Fibonacci generation 128), 14 nested dyadic bin widths 2^-j j=13..0, 21 mixture weights i/20, 2058 configurations. Verified mass conservation, monotonic TV under nested coarsening, overlap+TV=1, mixture scaling and zero TV at width 1. Generation 128 exact TV=1; widths 1/512 and finer retain TV=1; width 1/256 TV=1173/3850, 71 occupied bins; width 1/128 TV=977/3850; width 1/64 TV=1591/7700; width 1/16 TV=149/1925; width 1 TV=0. Canonical cases SHA256 eaff6e17b1b47b902fd411d94668a13cdad0b67a3486083fe439a2375b8929fd. Source bytes unchanged. Zero-origin floor bins selected, threshold depends on alignment; finite generation 128 not exact irrational limit. No independent replay, Rust or Pages update. Simulation only. Next phase offset sensitivity and translation-averaged distinguishability.
