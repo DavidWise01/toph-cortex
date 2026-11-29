@@ -1,0 +1,5 @@
+# HJC-078 — Persistent recovery authority
+
+.dlw
+
+Executed local Python pin.py: 21/21 assertions. Persistent SQLite authority row contains database UUID and three distinct Ed25519 public keys; insert/update/delete triggers; expected SHA-256 pin supplied to verifier. Recovery certificate domain binds database identity, intent digest, ancestry and ABORT. Two databases share keys and deliberately identical intent. Five adversarial cases refused and unchanged: substituted signer, wrong pin, cross-database certificate, missing signer, modified identity. Authorized resolutions succeed separately; replay refused; original issuance ancestry unchanged; no consumption telemetry. Full database backup clone with original pin returns REPLAY, demonstrating indistinguishability, not fresh cloned commitment. Test keys and expected pins held by same harness; no external durable pin storage, OS isolation, live socket integration or crash qualification. Rust and Pages not updated. Production HOLD. Next independent instance custody and pre-resolution clone negative control.
