@@ -1,0 +1,5 @@
+# HJC-109 — Hilbert space reconstruction
+
+.dlw
+
+Executed gram.py on frozen HJC104 410-knot results, converting exact algebraic coefficients with 65-digit Decimal working precision before float64 interpolation and NumPy eigvalsh. 25 Gram configurations: dimensions 3,9,18,36,72 and spacings 1/4096,1/128,1/32,1/8,1/2. All symmetric, unit diagonal, positive numerical eigenvalues and trace checks passed. Smallest observed eigenvalue 0.02045841454086067. Duplicate-position test has exact equal rows and null vector (1,-1,0), numerical eigenvalue -4.996e-16. Analytic PSD follows spectral feature map exp(2pi ifx) in L2 of normalized nonnegative Fourier measure; distinct positions yield strict PD since spectral density is positive on an interval around zero and distinct exponentials are linearly independent. Source unchanged. Results SHA256 2f534de0249134145767aaf15fd1ae0ac1eb023e2b2673f4500480a7375a627a. Numerical eigenvalues not certified intervals. No Rust execution or Pages deployment. Next induced metric and local square-root scaling. Simulation only.
