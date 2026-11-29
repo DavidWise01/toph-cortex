@@ -1,0 +1,45 @@
+{
+  "schema": "root0.time-dilation-evidence-referent/1",
+  "entry_id": "EXT-PLATOS-KEY-20261129-001",
+  "recorded_date": "2026-11-29",
+  "referent": "https://www.reddit.com/r/accelerate/comments/1y7b27x/introducing_platos_key_a_single_rotation_lets/",
+  "primary_source": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+  "publication_date": "2026-11-25",
+  "authors": [
+    "Vivien Cheng",
+    "Jerry Liu",
+    "Morris Yau",
+    "Chris Ré"
+  ],
+  "classification": "AI_LATENT_GEOMETRY_TIME_COMPRESSION_CANDIDATE",
+  "reported": {
+    "base_models": 12,
+    "families": 8,
+    "model_pairs": 20,
+    "facts": 8800,
+    "median_transfer_accuracy_percent": 41,
+    "median_self_swap_accuracy_percent": 55,
+    "chained_relative_accuracy_percent": 99,
+    "chains": 47,
+    "principal_components": 256,
+    "median_relative_accuracy_percent": 74,
+    "original_width_range": [
+      1536,
+      5120
+    ],
+    "dark_memories_recovered": 267,
+    "dark_memories_tested": 1463,
+    "reported_recovery_percent": 18
+  },
+  "mechanism": "Centered orthogonal Procrustes alignment with global scaling, fitted in closed form on paired factual keys; semi-orthogonal maps and reflections allowed; frozen model weights. Chained maps bypass intermediate model execution.",
+  "interpretation": "Candidate computational time compression via representation reuse and intermediate execution avoidance. Not demonstrated wall-clock acceleration, universal latent geometry, or physical time dilation.",
+  "verification": {
+    "reddit": "Inspected",
+    "primary_source": "Author research blog inspected; reported results not independently reproduced",
+    "independent_benchmark": "NOT_EXECUTED",
+    "physical_time_dilation": "NOT_ESTABLISHED",
+    "provenance": "Reddit repost and author blog describe same experiment, not independent witnesses"
+  },
+  "next_evidence_requirement": "Measure alignment fitting cost, matched quality, end-to-end latency, memory traffic and energy, direct versus chained maps; validate held-out tasks and independent replication.",
+  "watermark": ".dlw"
+}
