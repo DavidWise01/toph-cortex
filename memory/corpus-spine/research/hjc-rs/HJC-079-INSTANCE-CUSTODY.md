@@ -1,0 +1,5 @@
+# HJC-079 — Independent instance custody
+
+.dlw
+
+Executed Python custody.py: 12/12 assertions. Pre-resolution SQLite backup clones: unguarded original and clone both RESOLVED using identical certificate. Guarded pair uses separate SQLite claims table keyed by configuration pin and intent digest, FULL synchronous, exclusive flock, append-only update/delete triggers. Validation runs against disposable database copy before durable claim; invalid signature produces no claim. Two concurrent threads yielded RESOLVED,HOLD; losing snapshot unchanged, winner one resolution, ancestry intact, retry HOLD, one durable claim, no consumption. This is cooperative single-host custody, not independent external administration. Direct resolver bypass, custody rollback/cloning, claim-to-local-resolution crash gap, path substitution and TOCTOU remain unqualified. Temporary databases removed. Rust and Pages not updated. Next claim-to-resolution crash qualification and authority bypass containment. Production HOLD.
