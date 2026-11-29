@@ -1,0 +1,39 @@
+{
+  "schema": "root0.time-dilation-evidence-referent/1",
+  "entry_id": "EXT-LITTLEBIT-20261128-001",
+  "recorded_date": "2026-11-28",
+  "referent": "https://www.reddit.com/r/SmallModel/comments/1y5rq74/samsung_shrinks_13b_ai_model_to_under_1gb_with/#lightbox",
+  "primary_source": "https://research.samsung.com/research-papers/LittleBit-Ultra-Low-Bit-Quantization-via-Latent-Factorization",
+  "paper": "https://arxiv.org/abs/2506.13771",
+  "supporting_sources": [
+    "https://research.samsung.com/blog/LittleBit-Ultra-Low-Bit-Quantization-via-Latent-Factorization",
+    "https://www.aifrontier.co.jp/en/ai-news/samsung-littlebit-sub-1-bit",
+    "https://www.trueseeker.com/case/c0c5b284cae8"
+  ],
+  "publication_date": "2025-12-02",
+  "publication": "NeurIPS 2025",
+  "classification": "AI_CAPABILITY_TIME_COMPRESSION_REPORTED",
+  "reported": {
+    "model": "Llama2-13B",
+    "fp16_gb": 26.06,
+    "compressed_gb": 0.84,
+    "memory_ratio": 31.02,
+    "nominal_bpw": 0.1,
+    "potential_kernel_speedup": 11.6
+  },
+  "derived": {
+    "memory_reduction_percent": 96.78
+  },
+  "mechanism": "Low-rank latent factorization, binary factors, learned multiscale compensation and quantization-aware training.",
+  "verification": {
+    "reddit": "Direct fetch failed; exact supplied URL retained; post content and image unverified.",
+    "primary_source": "Samsung Research publication inspected; supports under 0.9 GB, nearly 31x reduction and potential kernel-level speedup.",
+    "exact_sizes": "Secondary sources report paper table values; not independently reproduced.",
+    "independent_benchmark": "NOT_EXECUTED",
+    "physical_time_dilation": "NOT_ESTABLISHED",
+    "provenance": "Secondary accounts refer to the same underlying research; not independent experimental witnesses."
+  },
+  "interpretation": "Representational compression can reduce memory traffic and potentially kernel execution time. Memory reduction does not establish equivalent model quality, end-to-end latency, or relativistic time dilation.",
+  "next_evidence_requirement": "Matched hardware, workload, quality, batch size, end-to-end latency, kernel timings, total memory, energy and training cost; independently reproduced.",
+  "watermark": ".dlw"
+}
