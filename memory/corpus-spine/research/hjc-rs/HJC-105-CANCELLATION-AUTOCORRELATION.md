@@ -1,0 +1,5 @@
+# HJC-105 — Cancellation autocorrelation
+
+.dlw
+
+Executed Python autocorrelation.py on retained HJC101 and HJC104 results. 48 weighted level-set layers (23 positive,25 negative); 819 knot/midpoint reconstruction checks, maximum error 3.968179951296946e-17. 501 integer frequencies 0..500; independent Fourier evaluation via level-set squared transforms and piecewise-linear slope jumps, maximum discrepancy 8.456776945386935e-18. DC 0.0006289385584524876; largest sampled nonzero frequency value at 1, secondary concentration 13–15. All sampled spectral values positive. General nonnegativity and positive-definiteness follow analytically from weighted autocorrelation identity. Initial reconstruction failed because retained segments omit final endpoint; restored endpoint by reflection around exact mean, as in HJC102. Source bytes unchanged. Results SHA256 ebed32a7d2b358f563acb9fde86044d92e96a2c67c855b63209e54a7befd095b. Numerical checks use float64, not exact Fourier arithmetic. No independent language replay, Rust compilation or Pages deployment. Next spectral mass sum rule and high-frequency tail bound. Simulation only.
