@@ -1,0 +1,5 @@
+# HJC-080 — Durable custody recovery
+
+.dlw
+
+Executed Python recover.py: 24/24 assertions. Three actual subprocess exits 81,82,83 after claim, local resolution, confirmation respectively. Durable counts at interruption (1,0,0), (1,1,0), (1,1,1); each recovered to (1,1,1). Clone held and unchanged in all three; original issuance preserved, no consumption telemetry; repeated recovery REPLAY. Separate SQLite custody store with FULL synchronous, flock, append-only claims and confirmations, exact certificate bytes checked against local resolution; owner bound to filesystem device/inode. Local resolution uses HJC-078 pinned three-key verifier. APPLIED inferred from local resolution row, not a separate custody event. Cooperative single-host only; inode reuse, path replacement, direct resolver bypass, custody rollback, joint cloning, physical power loss unqualified. Fault switches test-only. No Rust compiler located, no Pages update. Next enforce resolver boundary and stable instance identity. Production HOLD. Phase 4/8, 86 reported cumulative assertions.
