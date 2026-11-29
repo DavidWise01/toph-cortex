@@ -1,0 +1,5 @@
+# HJC-081 — Sovereign instance credential
+
+.dlw
+
+Executed boundary.py locally: 12/12 assertions. Ed25519 instance proof binds domain HJC081/instance, challenge, configuration pin and recovery body. Wrong signing key and challenge refused, unchanged state. Actual subprocesses UID 31004 attempted read and append opens on root-owned database and custody store inside mode 0700 directory: four PermissionError refusals. Valid proof CONFIRMED, repeated proof REPLAY, one resolution, original issuance unchanged, no consumption. Wrapper retains HJC-080 device/inode binding. Expected public key and challenge passed by harness, not pinned server configuration; no fresh challenge lifecycle, proof replay prevention independent of existing resolution, actual service boundary, root bypass or external custody tested. Temporary databases removed. Rust compiler not found in PATH; Pages not updated. Phase 5/8, 98 cumulative reported assertions. Production HOLD. Next pinned instance credential and UID-separated resolver endpoint.
