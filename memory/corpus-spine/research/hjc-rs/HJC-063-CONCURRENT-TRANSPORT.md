@@ -1,0 +1,5 @@
+# HJC-063 — Concurrent transport pressure
+
+ROOT0 · .dlw
+
+Executed Python pressure.py and client.py against mounted HJC-062/HJC-060 components. Four bounded worker slots, serialized writer lock, peer UID check before slot admission. Initial 400ms saturation tests failed; probe returned TIMEOUT, so increased experimental deadline to 2s and stall duration to 2.5s. Revised run 15/15 assertions: saturated probe BUSY, unauthorized probe DENIED, unchanged state; four stalls TIMEOUT; valid request with two stalled peers CONSUMED in 0.819672847s client elapsed; two further stalls TIMEOUT; prefix, event and evidence parity; oversize refused; 16 retries all REPLAY; no additional commit, historical bytes unchanged. Head 7aa050674e7d34c504554cec4acf0396ddac2f6bc9dafee3e0871ebeae7f2bfe. Admission probes send no payload; immediate closure with unread payload can cause connection reset, not guaranteed BUSY delivery. No strict fairness or 400ms concurrency qualification; historical fixtures, shared administrator, temporary DB, no native Rust or Pages deployment. HJC-039 HOLD. Next explicit admission handshake and deadline-controlled pressure harness. Report only.
