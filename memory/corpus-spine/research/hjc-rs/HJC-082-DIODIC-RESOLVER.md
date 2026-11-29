@@ -1,0 +1,5 @@
+# HJC-082 — Diodic resolver endpoint
+
+.dlw
+
+Executed local endpoint.py: 13/13 assertions. Actual Unix domain socket server UID 31005, client UID 31004, denied UID 31001 via SO_PEERCRED. Protected server configuration pins Ed25519 instance public key; service issues 256-bit random connection nonce, accepts one proof binding HJC082/instance domain, nonce, configuration pin and recovery body. Wrong key refused, state unchanged, valid proof CONFIRMED, previous proof against fresh nonce INVALID, fresh retry REPLAY. Five observed nonces distinct, including abandoned connection. One resolution, issuance ancestry unchanged, no consumption. Three actual client read opens denied for DB, custody store, config. Inherited HJC080 device/inode and cooperative custody. Serial listener, 800ms per socket operation timeout rather than absolute deadline; slow-client denial-of-service unqualified. No service crash or restart tests, no external independent custody, root bypass remains. Rust not available in PATH, Pages not updated. 6/8 phase bounds, 111 primary cumulative assertions. Next bounded reception, absolute deadline and challenge lifecycle pressure. Production HOLD.
