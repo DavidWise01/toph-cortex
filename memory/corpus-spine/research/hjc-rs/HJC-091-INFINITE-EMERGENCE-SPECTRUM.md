@@ -1,0 +1,5 @@
+# HJC-091 — Infinite emergence spectrum
+
+.dlw
+
+Executed Python spectrum.py using per-pivot generating polynomial coefficient accumulation; independently executed Node replay.mjs enumerating all 65536 masks and eligible free coordinates. Exact equality of all 53 ordered (slope, intercept, multiplicity) rows; SHA256 6755b3a0569f1931725e3a1a025145faf64d8e4c9412dd24486dddc66c677d28. Source HJC089 SHA256 4b5ab44e84dbe7969f3f0739b976eb4fd3636610d137ed1321e4074ad5ee34b4 unchanged. At t=384p in chamber (105,108), E=s*p+b/384. Multiplicity totals by slope 0,1,2,3: 0,3036,10032,10032. Total 23100. Minimum row (2,-66,30); maximum (3,0,60); largest multiplicity 1530 at (3,-90). Uniform vertex mean coefficients s=403/175, b=-2748/175, hence mean E=(403/175)p-229/5600. At limiting p=(5-sqrt(5))/10 all 53 values distinct by HJC090 ordering. Uniform vertex weighting is a chosen counting measure, not dynamical probability. Python and Node source executed locally; Rust not in PATH; Pages unchanged. Report only. Next moment spectrum, exact variance and phase freeze. Simulation only.
