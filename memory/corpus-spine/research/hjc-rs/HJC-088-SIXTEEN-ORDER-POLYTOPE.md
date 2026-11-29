@@ -1,0 +1,5 @@
+# HJC-088 — Sixteen-order coupling polytope
+
+.dlw
+
+Executed Python polytope.py: 70786 assertions; Node replay.mjs: 513 assertions; total 71299. Read retained HJC086 evidence, 16 orders, counts sum 384. For each of 128 Fibonacci generations, exact integer greedy minimization/maximization of Hilbert-weighted completed-action count on capped simplex. 256 extrema, each at most one fractional allocation, all marginal constraints and pairwise improving-exchange exclusions checked. Node independently reconstructed every row and SHA256 59ec2b2fae95aaa7959570356080d38186f67104f8e86d1276436cf43ce4a380. Source SHA256 b2788db835f32e0537693fa903cdeb25c094f58a58c537f450d182c70d4a72c2 unchanged. Generation 128 joint expectation extrema approximately 0.3809114045000421 and 0.8291796067500631. Objective is selected model score, not measured physical quantity. All vertices not enumerated; two extrema per generation. Rust not in PATH; Pages unchanged. Simulation only. Next exact vertex counting and degeneracy by score classes.
