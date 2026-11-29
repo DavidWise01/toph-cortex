@@ -1,0 +1,5 @@
+# HJC-065 — Reception slot conservation
+
+ROOT0 · .dlw
+
+Actual local Python mixed.py execution: 38/38 assertions passed. Eight repeated mixed-load rounds at inherited 400ms receive deadline, four slots, single writer, UID 31004 client and UID 31005 service. 48 grants and 48 returns, 96 logged transitions, every transition satisfies active=granted-returned and 0<=active<=4. Eight BUSY probes, eight early disconnects, sixteen malformed requests, sixteen timeout responses (asserted in peer harness), one CONSUMED and seven REPLAY. Final active=0, exact prefix and signed evidence parity, historical bytes unchanged. Head 7aa050674e7d34c504554cec4acf0396ddac2f6bc9dafee3e0871ebeae7f2bfe. Sequential repeated rounds with short settling delays, not arbitrary scheduling or strict fairness proof. Thread creation failure and service termination while slots held untested. Historical fixtures and shared administrative custody. Temporary DB removed. Rust and Pages not updated. HJC-039 HOLD. Next worker-start failure and shutdown drain qualification. Report only.
