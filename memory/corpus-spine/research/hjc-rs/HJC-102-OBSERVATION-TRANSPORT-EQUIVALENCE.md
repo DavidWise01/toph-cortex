@@ -1,0 +1,5 @@
+# HJC-102 — Observation–transport equivalence
+
+.dlw
+
+Executed bridge.py using retained HJC101 cumulative segments and exact rational pairs in Q(sqrt(5)). Integrated the absolute difference of original and translated cumulative imbalance by sorting exact breakpoints. 15 widths, three exact equality cases (1/2,1,2). General identity epsilon*meanTV = (1/2) integral |H(x)-H(x-epsilon)| dx <= W1. Equality iff H(x)*H(x-epsilon)<=0 almost everywhere. Sufficient width equal to cumulative support span 2181/2800-(122/875)sqrt(5), approximately 0.46715680770860074, also tested exactly. Recovery ratios at 1/32 and 1/16 approximately 0.874158 and 0.595551, showing nonmonotonicity. Source bytes unchanged. Results SHA256 14120c35364055c8720b2c2be54ad61e4f853123d1c12e5a519d5987ac27a8cc. Uniform phase and half-open bins assumed. Support span sufficient, not claimed sharp. No independent language replay, Rust compilation or Pages update. Simulation only. Next exact same-sign overlap difference set and sharp equality widths.
