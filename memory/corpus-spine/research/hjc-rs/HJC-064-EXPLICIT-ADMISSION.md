@@ -1,0 +1,5 @@
+# HJC-064 — Explicit temporal admission
+
+ROOT0 · .dlw
+
+Actual local Python execution handshake.py and peer.py: 12/12 assertions passed. Reused HJC-062 bounded receiver and HJC-060 transaction verifier. Four reception slots, single writer, Unix peer UID 31004 and service UID 31005. READY handshake before cooperative client payload transmission; fifth connection BUSY; four stalled connections TIMEOUT; saturation probe sequence elapsed 1.523547 ms, not end-to-end transaction latency. Restored 400 ms reception deadline. Unauthorized peer DENIED, fragmented valid request CONSUMED, replay refused; prefix, full evidence and historical bytes unchanged. Exact historical event head 7aa050674e7d34c504554cec4acf0396ddac2f6bc9dafee3e0871ebeae7f2bfe. One pressure client process uses four connections to reduce scheduling overhead. Single run, no statistical latency or fairness claim, no validation against clients ignoring handshake. Historical signed fixtures; shared privileged administrator; temporary database removed. Native Rust and Pages not updated. HJC-039 HOLD. Next repeatable mixed-load qualification and explicit slot accounting. Report only.
