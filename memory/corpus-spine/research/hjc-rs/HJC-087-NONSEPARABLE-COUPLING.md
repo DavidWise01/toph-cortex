@@ -1,0 +1,5 @@
+# HJC-087 — Nonseparable complementary coupling
+
+.dlw
+
+Executed Python couple.py: 14338 assertions; independent Node replay.mjs: 385 assertions; total 14723. Read retained HJC086 results, 16 orders, 384 schedules; six complete orders total 162, remainder 222. For 128 Fibonacci generations, construct exact joint distribution with x=P(H,complete), Frechet bounds max(0,p+q-1)<=x<=min(p,q), q=27/64. Evaluate lower, independent and upper coupling; distribute within each group proportional to original order frequencies. 384 configurations, 12288 cells; exact nonnegativity, normalization, both marginals, bounds and original source preservation. Node reproduced all rows and SHA256 ba20125d95f550f1522ec10b41177dcb7eaa4187303bf3169a742f2175955d37. Input file SHA256 b2788db835f32e0537693fa903cdeb25c094f58a58c537f450d182c70d4a72c2. This is classical statistical dependence, not quantum entanglement; proportional within-group allocation is a modeling choice, not exhaustive enumeration of full coupling polytope. Rust not found in PATH; Pages unchanged. Next full 16-order coupling polytope and extremal expectation. Simulation only. Report only.
