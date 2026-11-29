@@ -1,0 +1,5 @@
+# HJC-096 — Complementary information conservation
+
+.dlw
+
+Executed Python variation.py locally against retained HJC091 53-mode spectrum, source SHA256 75259354a7c5751b3f66d9652a8b31ddaa9ea77f069a20aa08193b80e38c2ad9. Exact Fraction arithmetic, 1827 assertions, 606 configurations (five rational reflection roots plus non-root 5/18, each at 101 mixture weights). Reflection islands sorted: 16007/58368 overlap 1320/23100 TV 33/35; 4941/17984 overlap 2946/23100 TV 3359/3850; 3757/13568 overlap 8400/23100 TV 7/11; 2167/7808 overlap 7662/23100 TV 2573/3850; 10057/35968 overlap 780/23100 TV 372/385. Non-root 5/18 disjoint TV 1. Irrational limit disjoint analytically by HJC093 rational root proof, not numerically sampled. Exact identity TV(mixture, reflected mixture)=abs(1-2lambda)*TV(original, reflection). Source unchanged. Results JSON SHA256 9ebe29448101934079aad875771c06d894359241b1877e07eec736142af14fd6. Exact observation assumption; finite resolution not tested. No Rust, independent replay or Pages update. Next finite-resolution distinguishability. Simulation only.
