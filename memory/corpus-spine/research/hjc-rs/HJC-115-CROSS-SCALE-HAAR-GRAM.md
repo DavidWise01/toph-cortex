@@ -1,0 +1,5 @@
+# HJC-115 — Cross-scale Haar Gram decorrelation
+
+.dlw
+
+Executed gram.py using frozen HJC104 profile SHA256 a0ebe421cb42c8327804eacf4a0ebbb28cd6cf09e5678b689d20d5d7dc119436. Five 32x32 matrices, exact signed unnormalized Haar Gram numerators in Q(sqrt(5)), exact symmetry and trace preservation. Nonzero ordered off-diagonal counts 0,296,990,990,990 for spans 1/4096,1/1024,1/32,1/8,1/2. Relative off-diagonal Frobenius norms 0,.18352381394121756,.33063435890660486,.5362033494742555,.4787241569126077. At k=16 largest diagonal Haar energy retention .5,.5083957779289046,.5788607732710591,.6484376126016211,.6563176061662154; optimal eigenvector retention .5,.5818555873858927,.68120327440706,.7581868057801552,.8002452614912436. Five budgets per span. Float64 eigenvalues and norms, not certified intervals. Source unchanged. Results SHA256 a497e5dc5b6244809e8d83f9f792c639a3555362f86b858e5de9174670f84dc3. No Rust execution or Pages deployment. Next endpoint-constrained compression and phase freeze. Simulation only.
