@@ -1,0 +1,5 @@
+# HJC-120 — Robust minimax geometry
+
+.dlw
+
+Simulation only. Executed minimax.py on SHA-256 verified HJC118 results (05af112f8fdc8daf70214c2d341ac46431378b90d943e2cdfd3b76e96c34d8f6). All 465 partitions and five scales present. For each minimum block size m=1..10, computed scale-specific feasible maxima and minimized worst absolute regret over shared partitions. At m=8, 45 feasible partitions; tied minimizers (8,15,9) and (9,15,8) within 1e-12, maximum regret 0.0008164839203587126 versus 0.002678200155966759 for (10,12,10). At m=8 retention for (8,15,9): .5,.5718327340964934,.621826974321014,.7001097666175742,.7025727028260578. At m=10 minimizer (10,12,10), regret .0002561238285445633. Source unchanged. Results SHA256 a081492289c0b0f11ef6b109111b6bc98e26973b1c83aa80b9f0168a88144796. Inherited float64 retention, no certified ranking intervals, no new eigensolver. Coverage-conditioned ideals change with m. No Rust execution or Pages deployment. Next reflection-invariant robust allocation and symmetry cost.
