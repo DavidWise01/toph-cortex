@@ -1,0 +1,5 @@
+# HJC-125 — Common projection geometry
+
+.dlw
+
+Simulation only. Executed common.py using frozen HJC104 profile, exact Fraction-pair kernel evaluation followed by float64 parity-restricted eigensolvers. Six rank-29 fixed projections trained on five individual normalized Gram matrices and their equal-weight mean. All 36 assertions passed (idempotence, anchor preservation, commutation, rank, symmetry, local ceiling). Mean-trained projection with five fixed anchors plus 12 even and 12 odd adaptive modes yields retention [0.9062499999999999,0.9128564771561118,0.9359465295284795,0.9555747518316189,0.9872645441538096]. Local normalized Gram equals I/32 analytically, giving universal worst-scale upper bound 29/32; mean-trained candidate matches numerically. Source unchanged. Results including full six projection matrices SHA256 0662b65a98da8a4c8a963836a6881ae84cbb738b8cf1ada1c4f386b333dc02f4. No certified intervals, independent replay, Rust execution or Pages update. Next common-projection rank frontier.
