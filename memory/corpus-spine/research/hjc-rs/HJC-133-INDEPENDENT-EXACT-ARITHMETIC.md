@@ -1,0 +1,5 @@
+# HJC-133 — Independent exact arithmetic
+
+.dlw
+
+Simulation only. Executed a new standalone Python verifier directly against HJC-132 ZIP SHA256 c0865896f911a4b6595de24d022df0ab0d9473f7e8c949237c132d8964c032bc. Three input ledgers pinned by SHA256. Independent rational-lag knot traversal and integer Bareiss elimination after denominator clearing; exact divisibility verified at every elimination step. Eight inertia counts [0,0,0,1,0,0,0,1]. All five upper bounds and ten lower bounds exactly match recorded rational values; two projections reconstructed, three parity exclusions, entire HJC131 results matched. Source SHA256 c5626af20081aa9d957defbfcf28902cde8ea1e6795af7daf0a799903059de8a; results SHA256 3c74089dae3b8ea88e9bc804b4a2ef3ccae7b40fd6e11da6cc0a42dd9c8f1ef1. No original verifier imported; shared Python Fraction runtime and mathematical premises remain. No upstream kernel derivation replay, Rust or Pages deployment. Next adversarial certificate mutation and fail-closed verification.
