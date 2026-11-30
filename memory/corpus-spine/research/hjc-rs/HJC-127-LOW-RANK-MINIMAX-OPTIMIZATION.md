@@ -1,0 +1,5 @@
+# HJC-127 — Low-rank minimax optimization
+
+.dlw
+
+Simulation only. Executed weighted.py using HJC126 construction and retained HJC104 profile. 495 simplex grid weights (denominator 8), 14 parity allocations across ranks 6–9, seeded differential evolution, 42464 objective evaluations, 90 assertions passed. Both source files unchanged. Best worst-scale recovery ranks 6–9: .14673378068829,.20413873661079765,.2500000000000002,.2812500000000002. Prior .13101490063453317,.1928380135661592,.2397718530842518,.28023925811955797. Upper .15555772981821375,.2129445497905526,.2500000000000001,.2812500000000001. Best even/odd adaptive ranks (1,0),(1,1),(1,2),(0,4). Rank 8 and 9 attain local ceiling numerically; rank 6 and 7 gaps unresolved. Full projections retained locally in results JSON SHA256 496d2737a8168dd593f4e56f97e4d550645497b2b5e84910c7bd25b655cfbef1. Numerical heuristic search, no interval certification, Rust or Pages update. Next weighted spectral dual upper bounds and low-rank certificates.
