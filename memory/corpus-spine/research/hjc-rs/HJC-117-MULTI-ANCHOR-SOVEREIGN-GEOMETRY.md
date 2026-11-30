@@ -1,0 +1,5 @@
+# HJC-117 — Multi-anchor sovereign geometry
+
+.dlw
+
+Simulation only. Executed anchors.py using the frozen HJC104 profile and exact Fraction-pair kernel evaluation, then float64 QR complement and eigensolver. Selected 32 increments partitioned into contiguous blocks 10,12,10. Orthonormal anchor matrix A; projection P=AA^T+QUU^TQ^T, top k-3 restricted eigenvectors. Ky Fan principle gives constrained optimality, PA=A preserves all block sums and total endpoint. Five spans 1/4096,1/1024,1/32,1/8,1/2 and budgets 3,4,8,16,32. 150 assertions passed; maximum anchor Frobenius residual 6.148656226532941e-16. At k=16 constrained retentions .5,.5726243646170434,.6199652580854063,.7000001496278865,.7013851799760047; unconstrained .5,.5818555873859049,.6812032744070547,.758186805780154,.8002452614912452. Source bytes unchanged. Results SHA256 f14b880a6cc375f5a5837ce2d4ddde06f2e8ce7cba23cc6edb8398f2f6c41b4d. Numerical tests not interval certificates. Rust absent from PATH; no Rust execution or Pages deployment. Next anchor partition sensitivity and rank feasibility.
