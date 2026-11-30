@@ -1,0 +1,5 @@
+# HJC-121 — Reflection-invariant sovereign geometry
+
+.dlw
+
+Simulation only. Executed symmetry.py against HJC118 results, SHA256 05af112f8fdc8daf70214c2d341ac46431378b90d943e2cdfd3b76e96c34d8f6, unchanged after execution. Compared unrestricted and reflection-fixed partitions under identical coverage-conditioned scale ideals across ten minimum block sizes. Verified 465 unique partitions per scale, five scales, reversal regret parity within 1e-12, symmetric feasible counts and nonnegative symmetry costs within tolerance. At m=8, 45 feasible partitions, five symmetric; unrestricted minimizers (8,15,9),(9,15,8), regret .0008164839203587126; symmetric optimum (8,16,8), regret .0009510616248835646; penalty .00013457770452485196. Zero numerical penalty at m=1,9,10. Results SHA256 ffe4951d05466734df3746c81ba70da2d2c6ad9cc32c81cd921d6ff20c93ead2. Inherited float64 rankings, not certified intervals; no new eigensolver, Rust execution or Pages deployment. Next reflection-equivariant paired projection and rank cost.
