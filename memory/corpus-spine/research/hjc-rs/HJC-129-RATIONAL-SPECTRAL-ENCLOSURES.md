@@ -1,0 +1,5 @@
+# HJC-129 — Rational spectral enclosures
+
+.dlw
+
+Executed cert.py. Exact rational sqrt(5) enclosure width 1e-40 via integer square root; trace-normalized kernel entries rounded to denominator 1e18 with exact entrywise error bounds, operator error <=32 times max entry error. Rational simplex weights denominator 1e12. Rational anchor and parity complement projectors. Eight exact rational LDL inertia checks certify first/second eigenvalue caps; add operator-error allowance for each retained dimension including anchors. Upper bounds (approx): rank6 parity (0,1) .1460550954247778, (1,0) .14673474916672036; rank7 (0,2) .20370475166707924, (1,1) .20420006249332862, (2,0) .19593608522415076. Initial coarse twice-largest-eigenvalue cap was tightened by second eigenvalue inertia. Source HJC104 and HJC128 unchanged by execution. Results SHA256 48547ac474bfef3109ce08cc68701e5a3b5dbf27ed4f6329e887b93e405ff99c. Certified upper bounds only; feasible lower bounds remain numerical. No Rust execution or Pages deployment. Next exact rational feasible projection witnesses.
