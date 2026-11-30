@@ -1,0 +1,5 @@
+# HJC-116 — Endpoint-constrained compression
+
+.dlw
+
+Simulation only. Executed compress.py against retained HJC104 profile using exact Fraction pairs for kernel evaluation, then float64 Gram matrices and Helmert complement basis. Five spans and five budgets (1,4,8,16,32): 125 numerical assertions passed. Projection P=uu^T+QUU^TQ^T with u=ones/sqrt(n), U top k-1 eigenvectors of Q^TGQ. Analytically P u=u and Ky Fan principle establishes constrained trace optimality. At k=16 constrained retention .5,.5735817403276802,.6591056448543734,.7352951597676205,.7665446945183149; unconstrained .5,.5818555873859048,.6812032744070549,.7581868057801541,.8002452614912454. Maximum numerical endpoint residual 5.431873226430496e-16. Source bytes unchanged. Results SHA256 b6e858a6281e66a0f491483bdb8c6b867edd4390c2275b06bd812f275a49c7c5. Numerical tests not certified intervals; unconstrained degenerate eigenspaces can have nonunique endpoint error. Mathematical phase HJC109–116 closed; no independent replay, Rust execution or Pages update. Next multi-anchor constrained compression.
