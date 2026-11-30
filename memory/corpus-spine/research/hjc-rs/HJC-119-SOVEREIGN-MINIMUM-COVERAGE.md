@@ -1,0 +1,5 @@
+# HJC-119 — Sovereign minimum coverage
+
+.dlw
+
+Simulation only. Executed pareto.py on retained HJC118 results SHA256 05af112f8fdc8daf70214c2d341ac46431378b90d943e2cdfd3b76e96c34d8f6. Filtered all 2325 existing partition configurations at ten minimum block sizes, producing 50 coverage frontier rows. 161 assertions passed: group counts, uniqueness, combinatorial feasible counts C(34-3m,2), monotonicity, unconstrained upper bounds, unchanged source bytes. At span 1/2, maximum retentions for m=1..10 (%) are 74.258507,72.482894,71.350777,70.674959,70.352058,70.277533,70.277533,70.277533,70.260062,70.138518. Plateau m=6..8 uses 8,16,8. At span 1/1024, 10,12,10 remains optimal at all coverage levels. Local span 1/4096 all tied within tolerance. Tie tolerance 1e-12; inherited floating-point rankings, no new eigensolver or interval certificates. Results SHA256 767ab0c6d407230dace85311ab0655f010c0b56bfcee45ea74fe7f8e58a30511. No Rust execution or Pages deployment. Next robust shared partition across observation scales.
