@@ -1,0 +1,5 @@
+# HJC-124 — Shared parity budget
+
+.dlw
+
+Simulation only. Executed shared.py over HJC123 results SHA256 dc6d26e4ad5097c69f9258c5617bca1f36879c4ed7f6832c53b9dbb2399bace0. All 210 budgets across five scales; worst-case recovery maximized at each rank 5..32. Initial equality hypothesis failed at rank 5; corrected to upper-bound assertion. Best worst-case recovery at ranks 5,6,7 is approximately .07609752,.155558,.212945; ranks 8..32 attain k/32 within 1e-12. Minimum ranks for 50/75/90/95/99 percent: 16/24/29/31/32, with respectively 11/9/4/2/1 optimal shared budgets. Rank29 balanced adaptive budget (12,12) gives recoveries .90625,.9301282758602066,.9513835194812317,.9666986324637122,.988853252408377. Shared budget does not imply identical eigenvectors or a common projection. Source unchanged. Results SHA256 7af74febb3d249a299a2a207f284200122559b6697f180d7e4c77eccf38839cf. Inherited numerical results, no new eigensolver or certified intervals. Mathematical phase HJC117–124 closed; Rust, independent replay and Pages outstanding. Next common projection optimization.
