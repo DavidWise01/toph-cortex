@@ -1,0 +1,5 @@
+# HJC-118 — Anchor partition sensitivity
+
+.dlw
+
+Simulation only. Executed partition.py against retained HJC104 profile, source bytes unchanged. Enumerated all 465 positive ordered contiguous compositions of 32 into three blocks, five spans, fixed rank 16. 2325 configurations, 13950 assertions including reflection parity. Exact Fraction-pair kernel evaluation followed by float64 QR/eigensolver. Best retentions by span 1/4096,1/1024,1/32,1/8,1/2: .5,.5726243646170434,.6427648241892897,.7191962872850631,.7425850658440145. Best symmetric partitions: all tied analytically locally; 10,12,10 at 1/1024; 1,30,1 at remaining three spans (numerical tie tolerance needed). At largest span original 10,12,10 retention .7013851799760047. Singleton anchors preserve independence but not balanced domain coverage. Reversal parity verified within 1e-12. Results SHA256 05af112f8fdc8daf70214c2d341ac46431378b90d943e2cdfd3b76e96c34d8f6. Numerical rankings not certified intervals. No Rust execution or Pages deployment. Next minimum domain coverage constraints and Pareto frontier.
