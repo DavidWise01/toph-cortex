@@ -1,0 +1,5 @@
+# HJC-128 — Weighted spectral dual bounds
+
+.dlw
+
+Simulation only. Executed dual.py using HJC127 construction and frozen HJC104 profile. Five parity allocations at ranks 6 and 7, six SLSQP starts each (30 runs). For each allocation, any simplex weight gives an analytic Ky Fan upper-bound formula; floating-point evaluation is not an interval certificate. Across allocations take maximum of lower and upper bounds separately. Rank 6 bracket [0.1467347480763412,0.14673474898488273], winning parity (1,0). Rank 7 bracket [0.20420004557747456,0.2042000621592611], winning parity (1,1). Other allocations' upper bounds below winning feasible values numerically. Rank 6 weights approximately [0,0,.3056707698932748,.24376007033894276,.45056915976778217]; rank 7 [0,0,.609790271817168,.1186673634119225,.27154236477090954]. Source HJC104 and HJC127 unchanged. Results SHA256 24beae21da101764d94eee60aab661d4ff36056db23bd8c1ca34955e4617596c. Exact Fraction-pair kernel evaluation then float64 eigenvalues and SLSQP. No certified intervals or independent replay; Rust and Pages not updated. Next rational weight witnesses and rigorous spectral enclosures.
