@@ -1,0 +1,5 @@
+# HJC-131 — Eigensolver-free certificate replay
+
+.dlw
+
+Simulation only. Executed replay.py using frozen HJC104 profile and hash-verified HJC129 and HJC130 ledgers. Reconstructed rational Gram enclosures, replayed eight LDL inertia checks, reproduced all five rational upper bounds and ten lower bounds exactly, reconstructed two rational projections and verified symmetry, idempotence, ancestry, reflection and rank. No eigensolver calls. Rank6 bracket approximately [0.14673474807634643,0.14673474916672036], exclusion margin 0.0006796526515686365. Rank7 bracket [0.2042000455769341,0.20420006249332862], exclusion margin 0.0004952939098548702. All three competing parity allocations strictly excluded by rational comparisons. Source bytes unchanged. Results SHA256 be5a661fbefe9ad11697329c49bd9bdfb9b80c2964ac633f9de095dccf6719fb. Replay shares kernel and LDL arithmetic with prior verifier; not a separately implemented arithmetic engine. Rust execution and Pages not performed. Next phase manifest and portable independent verifier.
