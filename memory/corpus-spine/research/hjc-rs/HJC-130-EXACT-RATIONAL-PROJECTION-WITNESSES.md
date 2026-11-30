@@ -1,0 +1,5 @@
+# HJC-130 — Exact rational projection witnesses
+
+.dlw
+
+Executed witness.py against HJC104, HJC128 and HJC129 retained artifacts. HJC104 and HJC129 SHA256 matched expected hashes; all three source ledgers unchanged. Constructed adaptive vectors from weighted rational Gram approximations using float64 eigenvectors as proposals, rounded to denominator 10^12, then exactly projected into rational parity complement. Each nonzero vector contributes vv^T/(v^Tv). Exact checks: parity, zero block sums, nonzero norm, projector idempotence, symmetry, anchor preservation, reversal commutation and trace rank. Ten rational scale lower bounds via trace(PM)-rank*32*entry error. Rank6 bracket approximately [0.14673474807634643,0.14673474916672036], gap 1.0903739046372914e-9; rank7 [0.2042000455769341,0.20420006249332862], gap 1.6916394501034216e-8. Upper bounds inherited from HJC129, not independently replayed this turn. Results SHA256 ce3ba294fa51ca7776742070045b82fb6e590a6249eb85834d11270b668cda68. Exact rational vectors and bounds retained in local results. Rust unavailable; Pages not updated. Next independent certificate replay and parity exclusion.
