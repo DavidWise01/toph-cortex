@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HJC-482E | Root XIX</title>
+<style>
+:root{color-scheme:dark;--bg:#08130c;--ink:#d6ecdf;--green:#80e83b;--amber:#dc9145;--violet:#9874cf;--line:#31443a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#14291d,var(--bg) 72%);color:var(--ink);font:15px/1.6 ui-monospace,Consolas,monospace}
+main{max-width:920px;margin:42px auto;padding:0 20px 60px}h1,h2{font-family:Georgia,serif}h1{font-size:clamp(27px,5vw,42px);line-height:1.12;margin:0 0 8px}h2{font-size:22px;margin:32px 0 10px;color:var(--green)}.sub{color:#a4bfae;margin:0 0 26px}.status{border:1px solid var(--green);padding:12px 15px;border-radius:10px;margin:22px 0;background:#102218}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.card{border:1px solid var(--line);padding:14px;border-radius:10px;background:#0d1a12}.k{font-size:11px;color:#99b29f;text-transform:uppercase;letter-spacing:.08em}.v{font-size:25px;font-weight:800;color:var(--green);margin-top:5px}table{border-collapse:collapse;width:100%;margin:10px 0 20px}th,td{text-align:left;border-bottom:1px solid var(--line);padding:9px 7px}th{color:#a4bfae;font-size:12px}code,pre{font-family:inherit}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#050b07;border:1px solid var(--line);padding:14px;border-radius:10px}.muted{color:#9cb0a1;font-size:13px}.bar{height:12px;background:#24372a;border-radius:99px;overflow:hidden}.bar>i{display:block;height:100%;width:48.8585%;background:var(--green)}@media(max-width:620px){.grid{grid-template-columns:1fr}main{margin-top:25px}}
+</style>
+<body><main>
+<p class="sub">TOPH CORTEX · HILBERT–JACOBI–CASIMIR · ROOT XIX</p>
+<h1>HJC-482E · Sixth-boundary expansion</h1>
+<p class="sub">First index 5 · Second-index interval 118–149 · Append-only qualification record</p>
+<div class="status"><strong>LOCAL QUALIFICATION: PASS</strong> — 109,405 assertions executed; 108,720 altered-signature rejections; zero failed assertions.</div>
+<div class="grid">
+<div class="card"><div class="k">New assertions</div><div class="v">109,405</div></div>
+<div class="card"><div class="k">Mutation rejections</div><div class="v">108,720</div></div>
+<div class="card"><div class="k">Additional controls</div><div class="v">685</div></div>
+<div class="card"><div class="k">Protected original inputs</div><div class="v">258 / 258</div></div>
+<div class="card"><div class="k">Authentic signature controls</div><div class="v">9 / 9</div></div>
+<div class="card"><div class="k">Execution time</div><div class="v">12.836 s</div></div>
+</div>
+<h2>1 · Mathematical qualification</h2>
+<p><code>i = 5</code>, <code>118 ≤ j ≤ 149</code>, with <code>j &lt; k ≤ 511</code>.</p>
+<p><code>9 × Σ(j=118..149)(511−j) = 108,720</code>.</p>
+<p>Nine anchor-role lanes each rejected 12,080 altered signatures: three anchors × three roles (origin, custody, witness).</p>
+<h2>2 · Predecessor and execution checks</h2>
+<table><tbody>
+<tr><th>Check</th><th>Result</th></tr>
+<tr><td>Retained receipt and source pins</td><td>52 / 52 each PASS</td></tr>
+<tr><td>HJC-482D receipt SHA-256 pin</td><td>PASS</td></tr>
+<tr><td>HJC-482D source SHA-256 pin</td><td>PASS</td></tr>
+<tr><td>HJC-482D nine-lane coverage</td><td>9 / 9 PASS</td></tr>
+<tr><td>SQLite integrity check</td><td>PASS</td></tr>
+<tr><td>Signed-chain verification</td><td>PASS</td></tr>
+<tr><td>Public test-key pins</td><td>3 / 3 PASS</td></tr>
+<tr><td>Authentic Ed25519 controls</td><td>9 / 9 PASS</td></tr>
+<tr><td>Altered-signature rejection checks</td><td>108,720 PASS</td></tr>
+<tr><td>Mutation-buffer restoration</td><td>9 / 9 PASS</td></tr>
+<tr><td>Original input preservation</td><td>258 / 258 PASS</td></tr>
+</tbody></table>
+<h2>3 · Sixth-boundary ledger</h2>
+<p>Recorded sixth-boundary coverage after 482E: <strong>561,816 / 1,149,885 = 48.8585%</strong>.</p>
+<div class="bar"><i></i></div>
+<div class="grid" style="margin-top:12px">
+<div class="card"><div class="k">Prior sixth-boundary records</div><div class="v">453,096</div></div>
+<div class="card"><div class="k">New mutation rejections</div><div class="v">108,720</div></div>
+<div class="card"><div class="k">Recorded sixth-boundary total</div><div class="v">561,816</div></div>
+<div class="card"><div class="k">Remaining sixth-boundary population</div><div class="v">588,069</div></div>
+</div>
+<h2>4 · Cumulative reported inventory</h2>
+<table><tbody>
+<tr><th>Measure</th><th>Prior through 482D</th><th>After 482E</th></tr>
+<tr><td>Combined reported assertions</td><td>13,674,078</td><td>13,783,483</td></tr>
+<tr><td>Recursive reported assertions</td><td>11,446,680</td><td>11,556,085</td></tr>
+<tr><td>Recorded triple mutations</td><td>6,271,011</td><td>6,379,731</td></tr>
+<tr><td>Remaining global mutation space</td><td>193,877,469</td><td>193,768,749</td></tr>
+</tbody></table>
+<p class="muted">Historical cumulative totals are inherited from retained predecessor receipts; this increment adds only the 109,405 assertions observed in this execution.</p>
+<h2>5 · Reproducibility commitments</h2>
+<div class="card"><div class="k">Verifier source SHA-256</div><code>017bd7304fface65dba23a5273331198357961f23530ce07d2236a9ba466e9cf</code></div>
+<div class="card" style="margin-top:9px"><div class="k">Execution receipt SHA-256</div><code>289c6832c7540609cb5174fb124c42abe085a15fd6b620409d7bdb4bd542a2cd</code></div>
+<div class="card" style="margin-top:9px"><div class="k">Execution log SHA-256</div><code>09905cb0d5d78ddaa33119584c5ca427237849dd580d3138f033ba01f609b5e5</code></div>
+<p>Scope: first index 5; second indices 118–149 only; direct Ed25519 verification using public test keys. SQLite was opened read-only. Historical cumulative totals were not rerun. The independent Rust and custody/finality qualifications remain outside this local test.</p>
+<h2>6 · Publication boundary</h2>
+<table><tbody>
+<tr><td>Git report commit and immutable readback</td><td>Pending immediate verification</td></tr>
+<tr><td>Site index update and readback</td><td>Pending immediate verification</td></tr>
+<tr><td>Live Pages deployment</td><td>Not yet verified</td></tr>
+<tr><td>Rust parity</td><td>NOT CLAIMED</td></tr>
+<tr><td>Independent custody/finality</td><td>HOLD</td></tr>
+</tbody></table>
+<p class="muted">HEGEMONIC · DIODIC · TEMPORAL · .dlw</p>
+</main></body></html>
