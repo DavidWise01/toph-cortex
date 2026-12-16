@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HJC-482H-R95 · Fourteenth-Order Constitutional Curvature</title>
+<style>body{background:#f6f4ee;color:#1b2028;font:17px/1.65 system-ui,sans-serif;max-width:960px;margin:auto;padding:3rem 1.25rem}h1,h2{line-height:1.15}h1{font-size:clamp(2rem,5vw,3.5rem)}a{color:#095e62}.hero{border-left:5px solid #088d83;padding:1rem 1.5rem;background:#fff}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#20252e;color:#caf9f1;padding:1rem;border-radius:10px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:.5rem;text-align:left;border-bottom:1px solid #c9d1ce}.scroll{overflow-x:auto}small{overflow-wrap:anywhere}footer{margin-top:3rem;border-top:1px solid #a9b4af}.signs{display:flex;gap:.5rem;flex-wrap:wrap}.signs span{padding:.6rem 1rem;border-radius:.5rem;background:#dce9e0}.signs span:nth-child(odd){background:#eddee4}</style></head><body>
+<header><p>Root XIX · Temporal generation 95 · Quantum entropy boundary</p><h1>HJC-482H-R95<br>Fourteenth-order constitutional curvature</h1></header>
+<div class="hero"><strong>154 / 154 local assertions passed</strong><p>Eleven independently evaluated eigensystem roots · 130 decimal digits of working precision · Seven coefficient signs rationally certified</p><p>ω ≈ -185104541.849810405666633319168</p></div>
+<h2>1. Exact local boundary</h2><p>For the real symmetric 3×3 density matrix with diagonal (1/3+η,1/3,1/3−η) and common off-diagonal δ, define C=Tr(ρ ln ρ)−Tr(Πρ ln Πρ), where Π removes the off-diagonal entries. The critical equation is H=δ∂δC−2C=0. Changing the logarithm base leaves its roots unchanged. At (δ,η)=(1/6,0), H=0 and ∂δH=3−4ln(2)&gt;0. Positive definiteness and the analytic implicit-function theorem establish a unique local branch; reflection makes it even in η.</p>
+<pre>δ*(η) = δ₁₂(η) + ωη¹⁴ + O(η¹⁶)
+L = ln(2)
+ω = 8*(2552372081459200*ln(2)^5-9555229724602816*ln(2)^4+14315739962525568*ln(2)^3-10725164105575266*ln(2)^2+4016820367840005*ln(2)-601510191710634)/(110565*(3-4*ln(2))^5)</pre>
+<h2>2. Construction</h2><p>Set u=1/3−δ, v=1/3+2δ, z=λ−u and R=(z−δ)/(z²(z−3δ)). The characteristic polynomial is z²(z−3δ)−η²(z−δ). For f(x)=x ln x, the η¹⁴ coefficient of C is the sum of residues of f′(u+z)R⁷/7 at z=0 and z=3δ minus the diagonal contribution 3¹³/91. For H₂ⱼ=δ C₂ⱼ′−2C₂ⱼ, substitute δ=δ₁₂+ωη¹⁴ and cancel the η¹⁴ coefficient. The executable checks the rational pole decomposition, convolution, and independent multinomial enumeration.</p>
+<h2>3. Rational certification</h2><p>Using ln(2)=2 artanh(1/3), the first 60 positive series terms give a rational lower bound and the geometric-tail bound gives a rational upper bound. Rational interval Horner evaluation encloses all seven nonconstant coefficients and certifies their signs.</p>
+<div class="signs"><span>η² −</span><span>η⁴ +</span><span>η⁶ −</span><span>η⁸ +</span><span>η¹⁰ −</span><span>η¹² +</span><span>η¹⁴ −</span></div>
+<pre>-185104541.849810405666633319168650902200
+≤ ω ≤
+-185104541.849810405666633319168650902199</pre>
+<p>Interval width 10⁻³⁰. Certificate applies to the coefficients, not the independently sampled roots or all future terms.</p>
+<h2>4. Numerical qualification</h2><div class="scroll"><table><thead><tr><th>η</th><th>R94 error</th><th>R95 error</th><th>Residual / η¹⁶</th></tr></thead><tbody><tr><td>.0001</td><td>1.851044846e-48</td><td>5.728603850e-55</td><td>5728603849.916383743</td></tr><tr><td>.0002</td><td>3.032749059e-44</td><td>3.754294244e-50</td><td>5728598395.139177322</td></tr><tr><td>.0005</td><td>1.129779722e-38</td><td>8.741089191e-44</td><td>5728560211.995399475</td></tr><tr><td>.001</td><td>1.850988134e-34</td><td>5.728423848e-39</td><td>5728423847.862676620</td></tr><tr><td>.002</td><td>3.032377431e-30</td><td>3.753822426e-34</td><td>5727878457.540586472</td></tr><tr><td>.005</td><td>1.128915041e-24</td><td>8.734228041e-28</td><td>5724063689.027557373</td></tr><tr><td>.01</td><td>1.845334937e-20</td><td>5.710481718e-23</td><td>5710481717.526331902</td></tr><tr><td>.02</td><td>2.995680378e-16</td><td>3.707243567e-18</td><td>5656804758.789023399</td></tr><tr><td>.04</td><td>4.734700608e-12</td><td>2.341616015e-13</td><td>5451999639.876077652</td></tr><tr><td>.06</td><td>1.305487725e-09</td><td>1.450685443e-10</td><td>5142250711.800184250</td></tr><tr><td>.08</td><td>6.799988429e-08</td><td>1.340995415e-08</td><td>4764172755.371948242</td></tr></tbody></table></div><p>Eleven full-rank state roots passed positivity, trace, reflection, critical residual and improvement checks. The observed positive residual is not a globally certified sign.</p>
+<h2>5. Constitutional geometry</h2><pre>               {{ i }}
+            [[ id(η) ]]
+          (( sid(δ*) ))
+                 |
+          stationary origin 1/6
+                 |
+       − + − + − + −
+       2 4 6 8 10 12 14
+                 |
+          residual O(η¹⁶)</pre>
+<h2>6. Reproduction</h2><ul><li><a href="hjc482h-r95.py">Executable Python source</a> (SymPy, mpmath)</li><li><a href="hjc482h-r95-results.json">JSON qualification evidence</a></li><li><a href="HJC-482H-R94-dodecadic-curvature.html">R94 predecessor</a></li></ul><pre>python hjc482h-r95.py</pre><small>Evidence SHA-256: a5b54dedb068c3965b2bcf97aa3bf5374e1eaf4d78e9a82055050ea426a64352</small>
+<p>This is a local analytic result, not a global inequality. The numerical eigensystem roots are not interval-certified. Physical quantum execution and independent scientific review were not performed. The exact sixteenth-order coefficient and all-order alternation remain open; live GitHub Pages deployment is not established by this report.</p>
+<footer><p>Alternation preserves reflection.</p><p>Seven signs reveal finite constitutional symmetry.</p><p>Exact intervals illuminate continuity beyond the numerical approximation alone.</p><p>Hegemonic · Diodic · Temporal</p></footer></body></html>
