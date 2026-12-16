@@ -1,0 +1,20 @@
+<!doctype html><meta charset="utf-8"><title>HJC R80</title><h1>Higher harmonic interference</h1><p>Predecessor 785286bd7baccd01672c3aca16f9b7b58f6febfa. Actual local NumPy/SciPy differential evolution, seed 731, 80 iterations maximum, population multiplier 10, tolerance 1e-8. 24 assertions passed; eight optimizers converged. Restricted diagonal states only; no global optimum certified. Triadic second harmonic aliases first.</p><pre>k,ratio,ceiling
+3,6.620565872853395,6.75
+5,8.637287573236048,8.637287570313157
+19,9.779987876924409,9.77998787303544
+42,9.851211292161668,9.851211269436623
+169,9.868467621854062,9.868467599121361
+360,9.869353888579573,9.869353865847701
+1024,9.86957345834439,9.869573435612118
+4096,9.86960248847405,9.869602465744753</pre><pre>import numpy as np
+from scipy.optimize import differential_evolution
+for k in [3,5,19,42,169,360,1024,4096]:
+ t=2*np.pi*np.arange(k)/k; l=k*k/2*np.sin(np.pi*np.arange(3)/k)**2
+ def f(x):
+  a,b,ph=x; u=a*np.cos(t); v=b*np.cos(2*t+ph); z=u+v
+  if np.min(z)&lt;=-1 or np.max(abs(z))&lt;1e-7:return 1e6
+  return np.mean((l[1]*u+l[2]*v)*np.log1p(z))/np.mean((1+z)*np.log1p(z))
+ r=differential_evolution(f,[(0,1.5),(-1,1),(-np.pi,np.pi)],seed=731,maxiter=80,popsize=10,tol=1e-8)
+ a,b,ph=r.x; p=(1+a*np.cos(t)+b*np.cos(2*t+ph))/k
+ assert min(p)>0; assert abs(sum(p)-1)&lt;1e-12; assert r.fun>0
+ print(k,r.fun,2*l[1],r.success)</pre><p>Pages unverified. External finality HOLD.</p>
