@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><title>HJC R83</title><h1>Analytical quantum entropy curvature</h1><p>Predecessor 727f21c20754ddc82a19a57f5568efe74dfde856. Set s=(p+q)/2,h=(p-q)/2,x=delta²,r=sqrt(h²+x). G(x)=F(r)-F(abs(h)), F(r)=(s+r)ln(s+r)+(s-r)ln(s-r). G'(x)=atanh(r/s)/r has nonnegative power series coefficients in x, so G convex and xG' >= G. Hence delta C' >= 2C and sigma >= 2g C for isolated two-level coherence only.</p><p>Actual Python execution: 120/120 assertions, 40 states, five population pairs, eight amplitudes. Normalized ratio range 1.0000078795726008 to 2.755620456204041.</p><pre>import math
+for p,q in [(.4,.2),(.3,.3),(.49,.01),(.001,.499),(.2,.1)]:
+ s=(p+q)/2; h=(p-q)/2
+ F=lambda r:(s+r)*math.log(s+r)+(s-r)*math.log(s-r)
+ for f in [.01,.1,.25,.5,.75,.9,.99,.999]:
+  d=f*math.sqrt(p*q); r=math.hypot(h,d)
+  C=F(r)-F(abs(h)); derivative=d/r*math.log((s+r)/(s-r))
+  assert s-r>0; assert C>0; assert d*derivative>=2*C-1e-14</pre><p>Pages unverified. External finality HOLD.</p>
