@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>HJC R84</title><h1>Collective quantum curvature</h1><p>Predecessor 1b409643cd73c13c0e6199f55c0e03768d0dff55. Orthogonal Fourier blocks: C=sum Cj, sigma=sum gj delta_j Cj', hence sigma >= 2 sum gj Cj by R83. Odd dimensions include a zero-weight stationary singleton; relative entropy evaluated on common support. Actual NumPy execution seed 731, eight random matchings per dimension 3,5,19,42,169,360,4096: 336/336 assertions, 56 states, 18760 blocks, ratio range 1.000121953692572 to 1.3827997644919086.</p><pre>import numpy as np
+rng=np.random.default_rng(731)
+for k in [3,5,19,42,169,360,4096]:
+ for trial in range(8):
+  n=k//2; idx=rng.permutation(k)[:2*n].reshape(n,2); w=rng.random((n,2))+.1; w/=w.sum(); p,q=w.T
+  f=rng.uniform(.01,.99,n); d=f*np.sqrt(p*q); s=(p+q)/2; h=(p-q)/2; r=np.hypot(h,d)
+  F=lambda z:(s+z)*np.log(s+z)+(s-z)*np.log(s-z)
+  C=F(r)-F(abs(h)); g=k*k/2*np.sin(np.pi*(idx[:,0]-idx[:,1])/k)**2
+  sig=g*d*d/r*np.log((s+r)/(s-r)); bound=2*np.dot(g,C)
+  assert np.all(s-r>0)
+  assert abs(w.sum()-1)&lt;1e-12
+  assert np.all(C>0)
+  assert np.all(sig>=2*g*C-1e-12)
+  assert sig.sum()>=bound-1e-10
+  assert bound>=2*g.min()*C.sum()-1e-10</pre><p>Overlapping blocks not covered. Pages unverified. External finality HOLD.</p>
