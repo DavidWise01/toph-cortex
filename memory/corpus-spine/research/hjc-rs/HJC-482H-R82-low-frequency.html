@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>HJC R82</title><h1>Quantum low-frequency construction</h1><p>Predecessor 2c346a2fb2754eda0b7964943fdc06865af3c9d1. Fourier stationary populations .4,.2 and remaining .4/(k-2). Adjacent coherence d=f sqrt(.08). Exact two-by-two reduction; no full dense 4096 matrix allocated. Actual local execution 140/140 assertions across 28 states, k=3,5,19,42,169,360,4096. Normalized ratios for f=.01,.1,.5,.9: 1.0000164052917577,1.0016508473918222,1.0489779543847142,1.3325925587478824. All exceed spectral ceiling; no improved upper bound. External finality HOLD.</p><pre>import numpy as np
+for k in [3,5,19,42,169,360,4096]:
+ g=k*k/2*np.sin(np.pi/k)**2
+ for f in [.01,.1,.5,.9]:
+  p,q=.4,.2; d=f*np.sqrt(p*q)
+  B=np.array([[p,d],[d,q]]); S=np.diag([p,q])
+  w,V=np.linalg.eigh(B); logB=(V*np.log(w))@V.T
+  C=np.sum(w*np.log(w))-p*np.log(p)-q*np.log(q)
+  sigma=2*g*d*logB[0,1]
+  assert min(w)>0
+  assert abs(np.trace(B)+.4-1)&lt;1e-12
+  assert np.linalg.norm(B@S-S@B)>0
+  assert C>0
+  assert sigma/C>=2*g-1e-8
+</pre><p>Pages unverified.</p>
