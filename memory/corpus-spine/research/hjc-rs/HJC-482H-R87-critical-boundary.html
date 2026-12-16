@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><title>HJC R87</title><h1>Critical symmetry boundary</h1><p>Predecessor 63737a48d55c5aae689618cfe9a8fd6191696f7a. Actual local execution: 406/406 assertions, 101 samples on [.2,.24], 100 increasing sampled transitions. Brent root .23252681897687677, ratio 6.749999999999989, minimum eigenvalue .06773141749379669, commutator .06712471076505358. Continuity proves existence; sampled monotonicity does not prove uniqueness.</p><pre>import numpy as np
+from scipy.optimize import brentq
+def measure(e):
+ S=np.diag([1/3+e,1/3,1/3-e]); R=S+(np.ones((3,3))-np.eye(3))/12
+ w,V=np.linalg.eigh(R); L=(V*np.log(w))@V.T
+ C=np.trace(R@L)-np.dot(S.diagonal(),np.log(S.diagonal()))
+ return (27/8*np.trace((R-S)@L)/C,min(w),np.trace(R),np.linalg.norm(R@S-S@R))
+f=lambda e:measure(e)[0]-6.75
+root=brentq(f,.2,.24,xtol=1e-14)
+rows=[measure(e) for e in np.linspace(.2,.24,101)]
+for e,(ratio,w,tr,n) in zip(np.linspace(.2,.24,101),rows):
+ assert w>0; assert abs(tr-1)&lt;1e-12; assert abs(n-e/np.sqrt(12))&lt;1e-12
+for a,b in zip(rows,rows[1:]): assert b[0]>a[0]
+assert f(.2)&lt;0&lt;f(.24)
+assert abs(f(root))&lt;1e-10
+assert f(root-1e-6)&lt;0&lt;f(root+1e-6)
+print(root,measure(root))</pre><p>Pages unverified. External finality HOLD.</p>
