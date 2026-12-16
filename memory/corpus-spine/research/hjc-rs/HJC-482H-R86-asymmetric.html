@@ -1,0 +1,8 @@
+<!doctype html><meta charset="utf-8"><title>HJC R86</title><h1>Asymmetric quantum interference</h1><p>Predecessor cb03c47e98e47686dd41f31b4c14b82289e18e41. S=diag(1/3+eta,1/3,1/3-eta), rho=S+(J-I)/12. Commutator norm eta/sqrt(12). Continuity of entropy ratio at eta=0 proves noncommuting subspectral states exist. Local execution 51/51 assertions, 9/10 ratios below 6.75.</p><pre>import numpy as np
+for eta in [.001,.005,.01,.02,.04,.08,.12,.16,.20,.24]:
+ S=np.diag([1/3+eta,1/3,1/3-eta]); rho=S+(np.ones((3,3))-np.eye(3))/12
+ w,V=np.linalg.eigh(rho); log=(V*np.log(w))@V.T
+ C=np.trace(rho@(log-np.diag(np.log(S.diagonal())))); sig=27/8*np.trace((rho-S)@log); N=np.linalg.norm(rho@S-S@rho)
+ assert min(w)>0; assert abs(np.trace(rho)-1)&lt;1e-12; assert C>0; assert sig>0; assert abs(N-eta/np.sqrt(12))&lt;1e-12
+ if eta==.001: assert sig/C&lt;6.75
+ print(eta,sig/C,N)</pre><p>Ratios at eta=.001,.2,.24: 6.62056883557351,6.691814285329397,6.771089261420677. Pages unverified. External finality HOLD.</p>
