@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HJC-482H-R94 · Dodecadic Constitutional Curvature</title>
+<style>body{background:#f6f4ee;color:#1b2028;font:17px/1.65 system-ui,sans-serif;max-width:960px;margin:auto;padding:3rem 1.25rem}h1,h2{line-height:1.15}h1{font-size:clamp(2rem,5vw,3.5rem)}a{color:#095e62}.hero{border-left:5px solid #088d83;padding:1rem 1.5rem;background:#fff}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#20252e;color:#caf9f1;padding:1rem;border-radius:10px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:.5rem;text-align:left;border-bottom:1px solid #c9d1ce}.scroll{overflow-x:auto}small{overflow-wrap:anywhere}footer{margin-top:3rem;border-top:1px solid #a9b4af}</style></head><body>
+<header><p>Root XIX · Temporal generation 94 · Quantum entropy boundary</p><h1>HJC-482H-R94<br>Dodecadic constitutional curvature</h1></header>
+<div class="hero"><strong>122 / 122 local assertions passed</strong><p>Eleven independently evaluated eigensystem roots · 120 decimal digits of working precision</p><p>ζ ≈ 6183307.730315733608631807717</p></div>
+<h2>1. Exact local boundary</h2><p>For the real symmetric 3×3 density matrix with diagonal (1/3+η,1/3,1/3−η) and common off-diagonal δ, define C=Tr(ρ ln ρ)−Tr(Πρ ln Πρ), where Π removes the off-diagonal entries. The critical equation is H=δ∂δC−2C=0. A change of logarithm base leaves the roots unchanged.</p>
+<pre>δ*(η) = δ₁₀(η) + ζη¹² + O(η¹⁴)
+L = ln(2)
+ζ = 4*(448439989043200*ln(2)^5-1680995861233344*ln(2)^4+2522333533438080*ln(2)^3-1892516173174674*ln(2)^2+709654593225519*ln(2)-106347727150128)/(280665*(3-4*ln(2))^5)</pre>
+<p>At (δ,η)=(1/6,0), H=0 and ∂δH=3−4ln(2)&gt;0. Positive definiteness and the analytic implicit-function theorem establish a unique local analytic branch, even in η by reflection symmetry. The result is local, not a global entropy inequality.</p>
+<h2>2. Constructive derivation</h2><p>Set u=1/3−δ, v=1/3+2δ, z=λ−u and R=(z−δ)/(z²(z−3δ)). The characteristic polynomial is z²(z−3δ)−η²(z−δ). For f(x)=x ln x, the η¹² coefficient of C is the sum of the residues of f′(u+z)R⁶/6 at z=0 and z=3δ minus the diagonal contribution 59049/22. For H₂ⱼ=δ C₂ⱼ′−2C₂ⱼ, substitute δ=δ₁₀+ζη¹² and set the η¹² coefficient to zero. The exact calculation independently checks the rational pole decomposition, truncated convolution, and multinomial coefficient enumeration.</p>
+<h2>3. Numerical qualification</h2><p>Eleven roots were evaluated separately using high-precision eigensystems of full-rank states, checking positivity, trace, reflection, critical equation residual and approximation improvement. The negative next residual is a sample observation, not a globally certified sign.</p>
+<div class="scroll"><table><thead><tr><th>η</th><th>R93 error</th><th>R94 error</th><th>Residual / η¹⁴</th></tr></thead><tbody><tr><td>.0001</td><td>6.183305879e-42</td><td>1.851044846e-48</td><td>-185104484.563771904</td></tr><tr><td>.0002</td><td>2.532679814e-38</td><td>3.032749059e-44</td><td>-185104312.705874592</td></tr><tr><td>.0005</td><td>1.509585316e-33</td><td>1.129779722e-38</td><td>-185103109.709757417</td></tr><tr><td>.001</td><td>6.183122632e-30</td><td>1.850988134e-34</td><td>-185098813.425962538</td></tr><tr><td>.002</td><td>2.532379609e-26</td><td>3.032377431e-30</td><td>-185081630.335980237</td></tr><tr><td>.005</td><td>1.508467699e-21</td><td>1.128915041e-24</td><td>-184961440.257584721</td></tr><tr><td>.01</td><td>6.164854381e-18</td><td>1.845334937e-20</td><td>-184533493.678057760</td></tr><tr><td>.02</td><td>2.502726043e-14</td><td>2.995680378e-16</td><td>-182841819.946294785</td></tr><tr><td>.04</td><td>9.900398878e-11</td><td>4.734700608e-12</td><td>-176381342.426008672</td></tr><tr><td>.06</td><td>1.215422732e-08</td><td>1.305487725e-09</td><td>-166592439.287329733</td></tr><tr><td>.08</td><td>3.569137874e-07</td><td>6.799988429e-08</td><td>-154613836.215429932</td></tr></tbody></table></div>
+<h2>4. Constitutional geometry</h2><pre>               {{ i }}
+            [[ id(η) ]]
+          (( sid(δ*) ))
+                  |
+         stationary origin 1/6
+                  |
+      η² → η⁴ → η⁶ → η⁸ → η¹⁰ → η¹²
+                  |
+          residual O(η¹⁴)</pre>
+<h2>5. Reproduction</h2><ul><li><a href="hjc482h-r94.py">Executable Python source</a> (SymPy, mpmath)</li><li><a href="hjc482h-r94-results.json">JSON qualification evidence</a></li><li><a href="HJC-482H-R93-decadic-curvature.html">R93 predecessor</a></li></ul><pre>python hjc482h-r94.py</pre><small>Evidence SHA-256: 1eb646474f40d2cc3dd1d2985f08baa1fa7fd0c37be6011a777f56137d80134b</small>
+<p>Numerical results are not interval-certified. Physical quantum execution and independent scientific review were not performed. The exact fourteenth-order coefficient is not yet established; live GitHub Pages deployment is not established by this report.</p>
+<footer><p>Reflection preserves continuity.</p><p>Twelve degrees refine the stationary boundary.</p><p>Higher curvature reveals structure without altering the original equilibrium.</p><p>Hegemonic · Diodic · Temporal</p></footer>
+</body></html>
