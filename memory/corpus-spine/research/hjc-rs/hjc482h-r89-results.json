@@ -1,0 +1,65 @@
+{
+  "assertions": 120,
+  "terminal_delta": 0.16666666666666666,
+  "terminal_ratio": 6.75,
+  "terminal_entropy": 0.23104906018664842,
+  "predicted_quadratic_coefficient": 2,
+  "rows": [
+    {
+      "eta": 0.001,
+      "delta": 0.16666466668375438,
+      "curvature_coefficient": 1.9999829122818724,
+      "quartic_residual": 17.087718127493634,
+      "min_eigenvalue": 0.16609065009151905
+    },
+    {
+      "eta": 0.002,
+      "delta": 0.16665866694006534,
+      "curvature_coefficient": 1.9999316503288567,
+      "quartic_residual": 17.08741778581004,
+      "min_eigenvalue": 0.16551730215387997
+    },
+    {
+      "eta": 0.005,
+      "delta": 0.1666166773418,
+      "curvature_coefficient": 1.9995729946664653,
+      "quartic_residual": 17.08021334139104,
+      "min_eigenvalue": 0.16381328166989967
+    },
+    {
+      "eta": 0.01,
+      "delta": 0.16646683721256836,
+      "curvature_coefficient": 1.9982945409829922,
+      "quartic_residual": 17.054590170079003,
+      "min_eigenvalue": 0.16102664128574398
+    },
+    {
+      "eta": 0.02,
+      "delta": 0.1658693791471771,
+      "curvature_coefficient": 1.9932187987239252,
+      "quartic_residual": 16.953003190187072,
+      "min_eigenvalue": 0.15565224715750978
+    },
+    {
+      "eta": 0.04,
+      "delta": 0.16350906139809135,
+      "curvature_coefficient": 1.9735032928595677,
+      "quartic_residual": 16.560441962770117,
+      "min_eigenvalue": 0.14567078326520566
+    },
+    {
+      "eta": 0.06,
+      "delta": 0.15967339219176552,
+      "curvature_coefficient": 1.9425762430280944,
+      "quartic_residual": 15.95104360330709,
+      "min_eigenvalue": 0.13661567868673954
+    },
+    {
+      "eta": 0.08,
+      "delta": 0.15448841574121577,
+      "curvature_coefficient": 1.9028517071017006,
+      "quartic_residual": 15.179420765359287,
+      "min_eigenvalue": 0.12832024850146936
+    }
+  ]
+}
