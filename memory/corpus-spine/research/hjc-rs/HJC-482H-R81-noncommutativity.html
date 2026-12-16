@@ -1,0 +1,6 @@
+<!doctype html><meta charset="utf-8"><title>HJC R81</title><h1>Quantum noncommutativity</h1><p>Predecessor 0c23afc03655100e35e385d7b09bfadc62d624ed. Actual NumPy execution seed 731, three complex random full-rank states per dimension, 20% maximally mixed regularization. 108/108 assertions passed. Minimum sampled ratios: 3:7.195503799; 5:16.282508097; 19:185.737344330; 42:973.750667273; 169:15326.414720804; 360:69036.075735015. All commutators nonzero. No improved upper bound; random states excite high frequencies. External finality HOLD.</p><pre>r=.8*X@X.conj().T/np.linalg.norm(X)**2+.2*np.eye(k)/k
+s=sum(np.roll(r,(j,j),(0,1)) for j in range(k))/k
+L=k*k/8*(np.roll(r,(1,1),(0,1))+np.roll(r,(-1,-1),(0,1))-2*r)
+# Hermitian eigendecomposition for matrix logarithms
+C=np.trace(r@(logr-logs)).real
+sigma=-np.trace(L@logr).real</pre><p>Pages unverified.</p>
