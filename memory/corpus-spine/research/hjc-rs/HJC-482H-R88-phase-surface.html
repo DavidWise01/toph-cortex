@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8"><title>HJC R88</title><h1>Constitutional phase surface</h1><p>Predecessor 18794035654dcf60f9104e4ea4a462cf6afb4f4e. det rho=1/27-eta²/3-delta²+2delta³. For 0&lt;delta&lt;1/3 positivity iff abs(eta)&lt;(1/3-delta)sqrt(1+6delta). Actual execution 3340/3340 assertions, 1111 grid states, seven refined roots. Sampled roots only, no uniqueness claim.</p><pre>import numpy as np
+from scipy.optimize import brentq
+def measure(e,d):
+ s=np.array([1/3+e,1/3,1/3-e]); A=d*(np.ones((3,3))-np.eye(3)); R=np.diag(s)+A
+ w,V=np.linalg.eigh(R); L=(V*np.log(w))@V.T
+ C=np.dot(w,np.log(w))-np.dot(s,np.log(s))
+ return (27/8)*np.trace(A@L)/C,w,R
+for d in [.01,.025,.05,1/12,.1,.12,.15,.18,.2,.25,.3]:
+ lim=(1/3-d)*np.sqrt(1+6*d); es=np.linspace(0,lim*.999,101); vals=[]
+ for e in es:
+  ratio,w,R=measure(e,d); vals.append(ratio-6.75)
+  assert min(w)>0; assert abs(np.trace(R)-1)&lt;1e-12; assert abs(np.linalg.det(R)-(1/27-e*e/3-d*d+2*d**3))&lt;1e-12
+ for a,b,fa,fb in zip(es,es[1:],vals,vals[1:]):
+  if fa*fb&lt;0:
+   r=brentq(lambda e:measure(e,d)[0]-6.75,a,b,xtol=1e-14)
+   assert abs(measure(r,d)[0]-6.75)&lt;1e-8
+   print(d,r)</pre><p>Roots: .327091774595, .312846661935, .282295204094, .232526818977, .204104635261, .166168490719, .094399574570. Last four slices no detected crossings. Pages unverified; external finality HOLD.</p>
