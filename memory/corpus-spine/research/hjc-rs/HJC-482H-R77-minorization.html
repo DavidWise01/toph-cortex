@@ -1,0 +1,15 @@
+<!doctype html><meta charset="utf-8"><title>HJC-482H-R77</title><h1>Optimal temporal minorization</h1><p>Predecessor c3140eddec0cc981e9f983669098ea3ae29b7269 independently retrieved. For d=min(m,k-m), lambda_m >= 2d^2. At T=1, epsilon >= 1-2 sum exp(-2d^2) >= 1-2/(exp(2)-1) > 0.6869 uniformly for k>=2.</p><pre>k       T           rate
+3       0+          3.375 (exact supremum)
+5       .252192     1.947786
+19      .330400     1.850530
+42      .333725     1.847039
+169     .333314     1.850175
+360     .333354     1.850133
+1024    .333349     1.850170
+4096    .333349     1.850175</pre><p>Actual local NumPy/SciPy bounded optimization on [.01,2]; triadic boundary resolved analytically. Interior estimates not globally certified or interval-certified. No physical execution. External finality HOLD.</p><h2>Reproduction</h2><pre>import numpy as np
+from scipy.optimize import minimize_scalar
+for k in [3,5,19,42,169,360,1024,4096]:
+    l=k*k/2*np.sin(np.pi*np.arange(k)/k)**2
+    f=lambda t:k*np.fft.ifft(np.exp(-t*l)).real.min()/t
+    r=minimize_scalar(lambda t:-f(t),bounds=(.01,2),method='bounded')
+    print(k,r.x,-r.fun,f(.25))</pre>
