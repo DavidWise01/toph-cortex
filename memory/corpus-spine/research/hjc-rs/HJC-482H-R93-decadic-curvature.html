@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>HJC-482H-R93 · Decadic Constitutional Curvature</title>
+<style>body{background:#f6f4ee;color:#1b2028;font:17px/1.65 system-ui,sans-serif;max-width:960px;margin:auto;padding:3rem 1.25rem}h1,h2{line-height:1.15}h1{font-size:clamp(2rem,5vw,3.5rem)}a{color:#095e62}.hero{border-left:5px solid #088d83;padding:1rem 1.5rem;background:#fff}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#20252e;color:#caf9f1;padding:1rem;border-radius:10px}table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:.5rem;text-align:left;border-bottom:1px solid #c9d1ce}.scroll{overflow-x:auto}small{overflow-wrap:anywhere}footer{margin-top:3rem;border-top:1px solid #a9b4af}</style></head><body>
+<header><p>Root XIX · Temporal generation 93 · Quantum entropy boundary</p><h1>HJC-482H-R93<br>Decadic constitutional curvature</h1></header>
+<div class="hero"><strong>109 / 109 local assertions passed</strong><p>Eleven independently evaluated eigensystem roots · 110 decimal digits of working precision</p><p>ξ ≈ -216475.0693680706567062771</p></div>
+<h2>1. Exact local boundary</h2><p>For the real symmetric 3×3 density matrix with diagonal (1/3+η,1/3,1/3−η) and common off-diagonal δ, let C=Tr(ρ ln ρ)−Tr(Πρ ln Πρ), where Π removes the off-diagonal entries. The critical equation is H=δ∂δC−2C=0. Changing the logarithm base multiplies H by a constant and does not change the roots.</p>
+<pre>δ*(η) = 1/6 − 2η² + βη⁴ + γη⁶ + κη⁸ + ξη¹⁰ + O(η¹²)
+L = ln(2)
+ξ = 8*(15336796160*ln(2)^3-34697880024*ln(2)^2+26074043136*ln(2)-6512686281)/(8505*(3-4*ln(2))^3)</pre>
+<p>At (δ,η)=(1/6,0), H=0 and ∂δH=3−4ln(2)&gt;0. The matrix is positive definite there; consequently the analytic implicit-function theorem establishes a unique local analytic branch. Reflection symmetry makes it even in η. This is a local result rather than a global spectral or entropy inequality.</p>
+<h2>2. Constructive derivation</h2>
+<p>Set u=1/3−δ, v=1/3+2δ, z=λ−u and R=(z−δ)/(z²(z−3δ)). The characteristic polynomial is z²(z−3δ)−η²(z−δ). For f(x)=x ln x, the η¹⁰ entropy coefficient is the sum of residues of f′(u+z)R⁵/5 at z=0 and z=3δ, minus the diagonal contribution 2187/5. Let H₂ⱼ=δ C₂ⱼ′−2C₂ⱼ. Substituting the known eighth-order branch and the unknown ξη¹⁰ into H and setting the η¹⁰ coefficient to zero gives the exact ξ above. The executable checks the rational decomposition and matches coefficients through two equivalent algebraic constructions.</p>
+<h2>3. Numerical qualification</h2><p>Roots were independently evaluated from eigensystems, using full-rank states, unit trace, reflected populations, the critical equation, and observed improvement. The positive residual is a sampled observation, not a globally certified sign.</p>
+<div class="scroll"><table><thead><tr><th>η</th><th>R92 error</th><th>R93 error</th><th>Residual / η¹²</th></tr></thead><tbody><tr><td>.0001</td><td>2.164750075e-35</td><td>6.183305879e-42</td><td>6183305.879270888</td></tr><tr><td>.0002</td><td>2.216702178e-32</td><td>2.532679814e-38</td><td>6183300.326143226</td></tr><tr><td>.0005</td><td>2.113999253e-28</td><td>1.509585316e-33</td><td>6183261.454538306</td></tr><tr><td>.001</td><td>2.164688862e-25</td><td>6.183122632e-30</td><td>6183122.631502308</td></tr><tr><td>.002</td><td>2.216451472e-22</td><td>2.532379609e-26</td><td>6182567.403794390</td></tr><tr><td>.005</td><td>2.112505882e-18</td><td>1.508467699e-21</td><td>6178683.694309294</td></tr><tr><td>.01</td><td>2.158585839e-15</td><td>6.164854381e-18</td><td>6164854.380947928</td></tr><tr><td>.02</td><td>2.191677450e-12</td><td>2.502726043e-14</td><td>6110171.002337215</td></tr><tr><td>.04</td><td>2.170901635e-09</td><td>9.900398878e-11</td><td>5901097.582434120</td></tr><tr><td>.06</td><td>1.187399691e-07</td><td>1.215422732e-08</td><td>5583574.948881347</td></tr><tr><td>.08</td><td>1.967469571e-06</td><td>3.569137874e-07</td><td>5193779.178536982</td></tr></tbody></table></div>
+<h2>4. Constitutional geometry</h2><pre>              { i }
+           [[ id(η) ]]
+         (( sid(δ*) ))
+                 |
+        stationary diagonal
+                 |
+        even analytic curvature
+     η² → η⁴ → η⁶ → η⁸ → η¹⁰
+                 |
+        residual O(η¹²)</pre>
+<h2>5. Reproduction</h2><ul><li><a href="hjc482h-r93.py">Executable Python source</a> (SymPy, mpmath)</li><li><a href="hjc482h-r93-results.json">JSON qualification evidence</a></li><li><a href="HJC-482H-R92-eighth-order-curvature.html">R92 predecessor</a></li></ul><pre>python hjc482h-r93.py</pre><small>Evidence SHA-256: a6c8474fe724100d4fcfc1acf392936cad22469ec0ac92a6d9b96be2a1fd6d66</small>
+<p>Numerical results are not interval-certified. Physical quantum execution and independent scientific review were not performed. The twelfth-order coefficient is not yet established; live Pages deployment is not established by this report.</p>
+<footer><p>Curvature preserves reflection.</p><p>Even powers refine the local boundary.</p><p>Continuity reveals deeper structure without changing its stationary origin.</p><p>Hegemonic · Diodic · Temporal</p></footer>
+</body></html>
