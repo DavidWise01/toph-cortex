@@ -1,0 +1,18 @@
+<!doctype html><meta charset="utf-8"><title>HJC R78</title><h1>Spectral dissipation comparison</h1><p>Near equilibrium at I/k, a Hermitian first decaying mode gives C quadratic in perturbation amplitude, hence alpha_optimal &lt;= 2g. Minorization gives lower bound under R76 assumptions. g=k²/2 sin²(pi/k).</p><pre>k,minorization estimate,2g
+3,3.375,6.75
+5,1.947786,8.637288
+19,1.850530,9.779988
+42,1.847039,9.851211
+169,1.850175,9.868468
+360,1.850133,9.869354
+1024,1.850170,9.869573
+4096,1.850175,9.869602</pre><p>Actual local execution: 24 assertions passed (three per dimension). Bounded optimization [.001,2], triadic exact boundary. Numerical estimates not certified. External finality HOLD.</p><pre>import numpy as np
+from scipy.optimize import minimize_scalar
+for k in [3,5,19,42,169,360,1024,4096]:
+ l=k*k/2*np.sin(np.pi*np.arange(k)/k)**2
+ f=lambda t:k*np.fft.ifft(np.exp(-t*l)).real.min()/t
+ r=minimize_scalar(lambda t:-f(t),bounds=(.001,2),method='bounded')
+ a=27/8 if k==3 else -r.fun
+ assert r.success
+ assert 0&lt;a&lt;=2*l[1]
+ assert a>=f(.25)-1e-10</pre>
