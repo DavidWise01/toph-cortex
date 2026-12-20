@@ -1,0 +1,53 @@
+{
+  "schema": "root0.time-dilation-evidence-referent/1",
+  "entry_id": "EXT-QUANTA-MOONLABS-20261220-001",
+  "recorded_date": "2026-12-20",
+  "referent": "https://quanta.moonlabs.one/#map",
+  "classification": "INFORMATIONAL_NAME_RECURRENCE_OBSERVATION",
+  "name_comparison": {
+    "observed": "Quanta",
+    "archived": "QUANTA",
+    "match": "Exact spelling ignoring case",
+    "archived_title": "QUANTA · The Wordle of Space",
+    "repository": "https://github.com/DavidWise01/quanta",
+    "initial_readme": {
+      "heading": "quanta",
+      "git_author_date": "2026-11-06T18:54:43Z",
+      "source": "https://github.com/DavidWise01/quanta/blob/5e1aac0817453a64039564324177bd4cdb64924d/README.md"
+    },
+    "titled_readme": {
+      "git_author_date": "2026-11-06T19:07:51Z",
+      "source": "https://github.com/DavidWise01/quanta/blob/5eeb77489324d5db76c092750786c5d8cc941087/README.md"
+    },
+    "calendar_days_from_titled_readme_to_observation": 44
+  },
+  "observation": {
+    "basis": "User-supplied screenshot. The original remains private.",
+    "heading": "Quantum Physics",
+    "view": "Topic map",
+    "displayed_interactive_labs": 120,
+    "topics_per_field": 20,
+    "fields": [
+      "Mathematics",
+      "Waves & particles",
+      "States & information",
+      "Atoms & symmetry",
+      "Many-body physics",
+      "Quantum field theory"
+    ]
+  },
+  "supporting_sources": [
+    "https://www.reddit.com/r/quantum/comments/1yp8ady/i_built_an_interactive_playground_for_curious/"
+  ],
+  "verification": {
+    "screenshot": "Name, address and topic map visually inspected.",
+    "repository": "Read the two README revisions at the linked commits. Dates are Git metadata.",
+    "external_page": "Direct retrieval unavailable. The observation comes from the supplied image.",
+    "supporting_source": "Indexed Reddit excerpt dated 2026-12-20 links the same domain and names Quanta. It describes 120 lessons and separately lists 77 virtual physics labs. Counts are source-specific and have not been audited.",
+    "external_first_publication": "UNKNOWN",
+    "physical_time_dilation": "NOT_ESTABLISHED"
+  },
+  "interpretation": "The shared name is the observation of interest. The 44 days separate a dated README from this observation. They do not measure development time, transmission delay or clock drift. No inference of copying, affiliation, priority or causal connection follows from the match.",
+  "next_evidence_requirement": "Independently dated releases or archived captures would help establish when the Moonlabs name and map first appeared.",
+  "watermark": ".dlw"
+}
