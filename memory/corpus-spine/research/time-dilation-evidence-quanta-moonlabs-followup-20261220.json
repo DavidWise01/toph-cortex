@@ -1,0 +1,254 @@
+{
+  "schema": "root0.time-dilation-evidence-referent/1",
+  "entry_id": "EXT-QUANTA-MOONLABS-20261220-002",
+  "recorded_date": "2026-12-20",
+  "observation_date": "2026-12-20",
+  "observation_timezone": "America/Chicago",
+  "referent": "https://quanta.moonlabs.one/#map",
+  "predecessor": {
+    "entry_id": "EXT-QUANTA-MOONLABS-20261220-001",
+    "record": "https://github.com/DavidWise01/toph-cortex/blob/d974bf3dc958f1e4a77dd00e753596fbf98325b1/memory/corpus-spine/research/time-dilation-evidence-quanta-moonlabs-20261220.json",
+    "blob_sha": "75e85ade668a4c96688d20d301696ac6aecb8d33"
+  },
+  "classification": "LIVE_SITE_FOLLOWUP_AND_NUMERICAL_MODEL_CHECK",
+  "date_scope": "On December 20, 2026 the observer supplied a screenshot and the reviewer inspected the rendered application. This date records observation. The screenshot capture time and first Moonlabs publication date are unknown.",
+  "method": "Read public UI text and varied the controls. Transcribed displayed values and recomputed them separately. No accounts, uploads, notebook saves or private source access. The observer's screenshot remains private.",
+  "catalog": {
+    "brand": "Quanta",
+    "heading": "Quantum Physics",
+    "map": {
+      "url": "https://quanta.moonlabs.one/#map",
+      "fields": [
+        "Mathematics",
+        "Waves & particles",
+        "States & information",
+        "Atoms & symmetry",
+        "Many-body physics",
+        "Quantum field theory"
+      ],
+      "topics_per_field": 20,
+      "displayed_total": 120
+    },
+    "course": {
+      "url": "https://quanta.moonlabs.one/#course",
+      "modules": 12,
+      "lessons_per_module": 10
+    },
+    "library": {
+      "url": "https://quanta.moonlabs.one/#library",
+      "distinct_lesson_links": 120
+    },
+    "atlas": {
+      "url": "https://quanta.moonlabs.one/#physics",
+      "branches": {
+        "mechanics": 5,
+        "electromagnetism": 5,
+        "thermodynamics": 5,
+        "relativity": 6,
+        "astrophysics": 4,
+        "cosmology": 4,
+        "waves_and_optics": 6,
+        "electronics": 5,
+        "nuclear_physics": 5,
+        "particle_physics": 5,
+        "fluid_mechanics": 5,
+        "plasma_physics": 5,
+        "advanced_mechanics": 4,
+        "statistical_physics": 4,
+        "advanced_astrophysics": 4,
+        "advanced_mathematics": 5
+      },
+      "sum_of_listed_labs": 77
+    },
+    "reality": {
+      "url": "https://quanta.moonlabs.one/#reality",
+      "displayed_experiences": 48
+    },
+    "scope": "The map and course group a total of 120 differently. The Physics Atlas counts labs by branch. These counts should not be summed as unique activities."
+  },
+  "comparison": {
+    "observed": "Quanta",
+    "archived": "QUANTA",
+    "match": "Exact spelling ignoring case",
+    "archived_title": "QUANTA · The Wordle of Space",
+    "repository": "https://github.com/DavidWise01/quanta",
+    "initial_readme": {
+      "heading": "quanta",
+      "git_author_date": "2026-11-06T18:54:43Z",
+      "source": "https://github.com/DavidWise01/quanta/blob/5e1aac0817453a64039564324177bd4cdb64924d/README.md"
+    },
+    "titled_readme": {
+      "git_author_date": "2026-11-06T19:07:51Z",
+      "source": "https://github.com/DavidWise01/quanta/blob/5eeb77489324d5db76c092750786c5d8cc941087/README.md"
+    },
+    "calendar_days_from_titled_readme_to_observation": 44,
+    "readme_evidence": "The dated README identifies a visual language, reading companion and interactive puzzles. Moonlabs presents a physics curriculum. Both use visual interaction.",
+    "later_readme": "https://github.com/DavidWise01/quanta/blob/e2ed610a63a222f94f170edcd23d4909da7032f6/README.md",
+    "search_scope": "Moonlabs search for lessons, labs and terms on the course page. Absence from this index does not establish absence in every page or source file.",
+    "hits": {
+      "time dilation": "Relativity lab",
+      "Hilbert": "Quantum mathematics lesson on Hilbert spaces and bra-ket notation"
+    },
+    "no_matches": [
+      "The Wordle of Space",
+      "David Lee Wise",
+      "ADA-046",
+      "persistent kernel",
+      "ouroborus",
+      "Jacobi",
+      "Josephson"
+    ],
+    "prior_name_use": {
+      "name": "Quanta",
+      "source": "https://quanta.ws/ojs/index.php/quanta/article/download/64/97#page=4",
+      "citation": "Quanta, October 2017, volume 6, issue 1, page 60, DOI 10.12743/quanta.v6i1.64",
+      "significance": "An earlier journal use shows why the shared word by itself is weak evidence of a connection."
+    },
+    "external_history": {
+      "dated_public_mention": {
+        "date": "2026-12-20",
+        "url": "https://www.reddit.com/r/quantum/comments/1yp8ady/i_built_an_interactive_playground_for_curious/",
+        "basis": "Indexed Reddit post naming Quanta and linking the domain. A post date cannot establish a first release."
+      },
+      "checks": "Public site, parent landing page, and indexed exact-domain and title searches including date-restricted searches. No reliable earlier Quanta subdomain release date or personal author credit established in these checks.",
+      "external_first_publication": "UNKNOWN"
+    }
+  },
+  "physics": {
+    "c_m_per_s": 299792458,
+    "precision": "Each recomputed model output compared at six significant digits. Integer outputs with trailing zeros suppressed count once. Reset repeated the baseline on each page and is excluded from counts.",
+    "light_clock": {
+      "url": "https://quanta.moonlabs.one/#physics/time-dilation",
+      "model": "Ideal transverse light clock moving at constant speed. gamma = (1 - beta^2)^(-1/2), proper tick = 2L/c, lab tick = gamma times proper tick, travel = beta times c times lab tick.",
+      "columns": [
+        "beta",
+        "gap_m",
+        "proper_ns",
+        "lab_ns",
+        "gamma",
+        "travel_m"
+      ],
+      "observed": [
+        [
+          0.8,
+          3,
+          20.0138,
+          33.3564,
+          1.66667,
+          8
+        ],
+        [
+          0.8,
+          6,
+          40.0277,
+          66.7128,
+          1.66667,
+          16
+        ],
+        [
+          0,
+          6,
+          40.0277,
+          40.0277,
+          1,
+          0
+        ],
+        [
+          0,
+          3,
+          20.0138,
+          20.0138,
+          1,
+          0
+        ],
+        [
+          0.6,
+          3,
+          20.0138,
+          25.0173,
+          1.25,
+          4.5
+        ],
+        [
+          0.99,
+          3,
+          20.0138,
+          141.874,
+          7.08881,
+          42.1075
+        ]
+      ]
+    },
+    "redshift": {
+      "url": "https://quanta.moonlabs.one/#physics/gravitational-redshift",
+      "model": "Stationary emitter at r outside a Schwarzschild horizon and receiver at infinity. Rate f = sqrt(1 - Rs/r), wavelength at infinity = local wavelength/f, redshift = 1/f - 1.",
+      "columns": [
+        "r_over_Rs",
+        "local_nm",
+        "distant_nm",
+        "rate_percent",
+        "redshift",
+        "distant_THz"
+      ],
+      "observed": [
+        [
+          1.6,
+          500,
+          816.497,
+          61.2372,
+          0.632993,
+          367.169
+        ],
+        [
+          1.2,
+          500,
+          1224.74,
+          40.8248,
+          1.44949,
+          244.78
+        ],
+        [
+          1.2,
+          600,
+          1469.69,
+          40.8248,
+          1.44949,
+          203.983
+        ],
+        [
+          2,
+          600,
+          848.528,
+          70.7107,
+          0.414214,
+          353.309
+        ]
+      ]
+    },
+    "muon": {
+      "url": "https://quanta.moonlabs.one/#evidence",
+      "papers": [
+        "https://www.nature.com/articles/268301a0",
+        "https://arxiv.org/abs/1301.0504"
+      ],
+      "quantity": "Mean positive muon lifetime",
+      "rest_us": 2.1969803,
+      "gamma_rounded": 29.33,
+      "predicted_us_display": 64.4374322,
+      "cern_measured_us": 64.419,
+      "cern_reported_uncertainty_us": 0.058,
+      "measured_minus_predicted_us_display": -0.0184322,
+      "qualification": "The two site views use the same comparison. This calculation combines a rounded CERN factor with the later MuLan rest lifetime. It is a consistency check on published numbers, not a reanalysis of original decay events."
+    }
+  },
+  "verification": {
+    "external_page": "RENDERED_AND_INTERACTED",
+    "settings": 10,
+    "model_readings": 40,
+    "scope": "The tabulated outputs are linked by equations. Forty readings do not constitute forty independent experiments.",
+    "predecessor_update": "This follow-up resolves the earlier direct access and catalog count limitations. It preserves the earlier record."
+  },
+  "interpretation": "The two projects share a name and use interactive visual explanations. The searches did not establish copying, common authorship, source transfer or priority. The 44 days describe a calendar interval. The CERN experiment concerns physical time dilation and is independent of this naming observation.",
+  "next_evidence_requirement": "A dated public snapshot or release of the exact Moonlabs app could narrow the chronology. A distinctive shared artifact with documented provenance would carry more weight than a shared name.",
+  "watermark": ".dlw"
+}
