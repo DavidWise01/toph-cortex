@@ -1,0 +1,120 @@
+{
+  "schema": "root0.time-dilation-evidence-referent/1",
+  "entry_id": "EXT-SKYDIVE-RATTLETOADS-20261220-001",
+  "recorded_date": "2026-12-20",
+  "observation_date": "2026-12-20",
+  "observation_timezone": "America/Chicago",
+  "referent": "https://www.reddit.com/r/hermesagent/comments/1yp1el5/ysk_the_future_of_computing_skydive_rattle/",
+  "predecessor": {
+    "entry_id": "EXT-QUANTA-MOONLABS-20261220-002",
+    "record": "https://github.com/DavidWise01/toph-cortex/blob/78323144f3047cc8ca5d9d12a2b9a340b5d01dea/memory/corpus-spine/research/time-dilation-evidence-quanta-moonlabs-followup-20261220.json",
+    "blob_sha": "15c32d8b0e4d3261aa67bd5a3ff8169d3a81828c"
+  },
+  "classification": "DATED_SOFTWARE_COMPARISON_AND_SYNTHETIC_COUNTEREXAMPLE",
+  "observation": {
+    "post": "YSK the Future of Computing: Skydive + Rattle",
+    "forum": "r/hermesagent",
+    "author": "u/kaidomac",
+    "reading": "The author discusses Skydive as a computer interface, Rattle as a programming language and Rattletoads as an NES project. The proposed voice-to-proof workflow is the author's suggestion. No integration between these systems was demonstrated in the material reviewed."
+  },
+  "timeline": {
+    "jane_design_git_date": "2026-11-07",
+    "jane_v60_saved_date": "2026-11-14",
+    "skydive_announcement": "2026-12-14",
+    "skydive_windows_update": "2026-12-18",
+    "rattletoads_maze_log_utc": "2026-12-19T17:13:45Z",
+    "reddit_observed": "2026-12-20",
+    "calendar_days_design_to_announcement": 37,
+    "calendar_days_v60_to_announcement": 30,
+    "calendar_days_design_to_observation": 43,
+    "scope": "Git metadata, saved-file dates, announcements, recorded test runs and observations are distinct dates. They cannot determine when development began."
+  },
+  "jane": {
+    "design": "https://github.com/DavidWise01/toph-cortex/blob/591af0a7d1725811b891583ed08951d1508a9d6b/research/isa256/ISA-256-031-jane-self-discovery-remembrance.md",
+    "design_blob": "75b7c2b95d013c812e950ca61b07efc4bda071ca",
+    "experiment": "Jane 031 restores the same snapshot for NONE, LEFT and RIGHT trials lasting eight frames each. Repeated local differences can suggest which region responds to input. The design notes leave end-to-end browser play unverified.",
+    "source_review": "Jane's Perception v60, Mission Control Instruction Grounding, private HTML saved November 14. Selected modules reviewed. The source and ROMs are excluded from this entry.",
+    "mechanism": "The AV-049 module uses JSNES to compare two no-input replays from a saved state. If their frame hashes match it compares a 12-frame button trial with three frames held against the baseline at native 256 × 240 resolution. AV-050 deduplicates by button and starting ancestry. The AV-057 START detector instead measures a persistent difference from an earlier frame. AV-060 records decoded prompts, attempts and transitions separately."
+  },
+  "skydive": {
+    "source": "https://openai.com/index/meet-skydive/",
+    "documented": "A person can type or speak instructions, watch screen-based desktop actions, steer the work and stop it. Skydive can click, type, navigate and annotate.",
+    "overlap": "Both connect visible state to inputs and subsequent observations. Jane can branch an emulator snapshot and probe what changes. OpenAI's announcement describes a user directing a live desktop and does not document that replay procedure."
+  },
+  "rattletoads": {
+    "revision": "7af22b3312cc7d22b859d38288404e664dfbb006",
+    "sources": {
+      "overview": "https://github.com/sadovsky/rattletoads/blob/7af22b3312cc7d22b859d38288404e664dfbb006/README.md",
+      "specification": "https://github.com/sadovsky/rattletoads/blob/7af22b3312cc7d22b859d38288404e664dfbb006/spec/specs/Replay.antt",
+      "implementation": "https://github.com/sadovsky/rattletoads/blob/7af22b3312cc7d22b859d38288404e664dfbb006/core/src/replay.rt",
+      "matrix": "https://github.com/sadovsky/rattletoads/blob/7af22b3312cc7d22b859d38288404e664dfbb006/docs/verification-matrix.md",
+      "maze": "https://github.com/sadovsky/rattletoads/blob/7af22b3312cc7d22b859d38288404e664dfbb006/results/phase4/replay-checks.txt",
+      "cpu": "https://github.com/sadovsky/rattletoads/blob/7af22b3312cc7d22b859d38288404e664dfbb006/results/phase6/unofficial/nestest.txt"
+    },
+    "scope": "The replay verifier's contract states that acceptance implies validity in its model. A defined power-on configuration, ROM and controller trace lead to a specified RAM value at a frame boundary. The spec awaits human review, and the model has hardware gaps.",
+    "reported_checks": "The saved log records agreement for 8,991 CPU states in each memory configuration. The maze check rejects frame 1,215 and accepts frame 1,216 for RAM[4] = 1. Removing the move at frame 600 causes rejection at 1,216. The log identifies a working tree. These are project-reported results, not fresh executions.",
+    "comparison": "Jane probes which input may have mattered. Rattletoads checks whether a supplied input history reaches a defined result. A successful replay alone cannot show that an agent understood the prompt or that a particular button was necessary."
+  },
+  "local_review": {
+    "runtime": "Node.js 24.24.0",
+    "method": "Extracted Jane v60 functions for pixel binding, boot detection and command interpretation. Stubbed screen reads, DOM and rendering. No cartridge, browser gameplay, Skydive session or Rattle proof run.",
+    "fixtures": "AV-049 tested black frames against 0, 1 and 61,440 white pixels. AV-057 used a zero 32 × 30 baseline at frame 72, START down at 72 and released at 75. Frames through 203 were zero, 64 for frame 85 only, or 64 from 85 onward. The last sequence also ran with no input. All 960 samples changed independently of input. AV-060 received a synthetic START attempt at 72, transition at 90 and first PRESS START decode at 110.",
+    "results": {
+      "pixels_0": "ABSTAIN: no visible response",
+      "pixels_1": "CANDIDATE: input-responsive pixels",
+      "pixels_61440": "ABSTAIN: global screen change",
+      "stationary": {
+        "phase": "START UNVERIFIED",
+        "verified": false,
+        "attempts": 1,
+        "final": 0
+      },
+      "flash": {
+        "phase": "START UNVERIFIED",
+        "verified": false,
+        "attempts": 1,
+        "final": 0
+      },
+      "unrelated": {
+        "phase": "TRANSITION VERIFIED",
+        "verified": true,
+        "attempts": 1,
+        "final": 64
+      },
+      "noinput": {
+        "phase": "TITLE / PROMPT UNKNOWN",
+        "verified": false,
+        "attempts": 0,
+        "final": 64
+      },
+      "noPrompt": "UNKNOWN",
+      "prompt": "START INSTRUCTION CANDIDATE",
+      "promptAndFlag": "OBSERVED TRANSITION",
+      "late": "SEMANTICS: OBSERVED TRANSITION",
+      "events": [
+        [
+          110,
+          "DECODE"
+        ],
+        [
+          90,
+          "TRANSITION"
+        ],
+        [
+          72,
+          "START ATTEMPT"
+        ]
+      ]
+    },
+    "finding": "The sustained change triggered verification after START even though the no-input sequence had the same pixels. Only the action arm opened a pending attempt. A late prompt also yielded OBSERVED TRANSITION. The event order rules out using that decode to explain the earlier input.",
+    "next_test": "Require a prompt decoded before the attempt for an instruction-following claim. Replay matched no-input and START trials from the same state and compare a predefined outcome. Withhold causal attribution if both succeed. Save the input trace and outcome for independent replay."
+  },
+  "interpretation": "The archive documents an earlier NES control experiment and a later public discussion of screen-guided action and formal replay. The overlap is architectural. No evidence here establishes copying, shared implementation, historical priority or physical time dilation.",
+  "verification": {
+    "jane": "PARTIAL_SOURCE_REVIEW_AND_SYNTHETIC_TESTS",
+    "rattletoads": "SPEC_IMPLEMENTATION_AND_LOG_REVIEW",
+    "skydive": "OFFICIAL_ANNOUNCEMENT_REVIEW",
+    "physical_time_dilation": "NOT_ESTABLISHED"
+  },
+  "watermark": ".dlw"
+}
