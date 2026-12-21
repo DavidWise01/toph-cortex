@@ -1,0 +1,21 @@
+{
+  "id": "INT-ADA-LOVELACE-20261221-001",
+  "recorded_at": "2026-12-21",
+  "record_type": "Time Dilation archive cross-reference",
+  "observation_status": "PARTIAL",
+  "source_record": "https://github.com/DavidWise01/convergence/blob/1a157ecb255321e4ffe7ec9926c757097d71214c/evidence/candidates/2026-12-21-ada-lovelace.json",
+  "source_blob": "7cb31a083b1f84554c4b525c7629d758aba442a1",
+  "previous_record": "time-dilation-evidence-gpt-ada-20261221.json",
+  "observed_content": "The 115 distinct file paths containing Lovelace span 45 public repositories. Of the 118 path and content combinations inspected, 107 have distinct Git blob IDs. Links, seals and mirrors count as locations. The counts exclude this investigation and prior recurrence logs.",
+  "source_links": {
+    "earliest_observed": "https://github.com/DavidWise01/merkle-bloom/blob/61d07b06055c7cfa26e5a99c31b64eaaf72ca1d4/index.html#L167",
+    "previous": "https://github.com/DavidWise01/convergence/blob/469f79265ca983fe1017353bf9e6917c21a5c825/evidence/candidates/2026-12-21-gpt-ada-name-recurrence.json",
+    "corpus": "https://github.com/DavidWise01/ud0/blob/bb22c2a7a278dc1245ae6ddff82755e0898ddc16/world2/corpus.jsonl",
+    "ada_alias": "https://github.com/DavidWise01/ada-lovelace/commit/62857f57aedaa5ec8e89b1a84a1c2fad2a7d9829",
+    "predictive": "https://github.com/DavidWise01/predictive-smear/blob/e7593ed31f285e91b608e0bec473cd6d0247fcbc/audits/ADA-001.json#L4",
+    "quanta_046": "https://github.com/DavidWise01/quanta/blob/4eaf1c288d63cb403ffd1ac0588c1f20a37ab0da/ada/ada-046-persistent-kernel.md"
+  },
+  "interpretation": "The 2026-05-16 A.A.L. page and the 2026-06-17 ADA project naming commit document local usage. The 2026-11-20 predictive-smear ADA-001 audit is retrospective. Quanta naming ancestry and external training provenance remain unknown.",
+  "ancestry_status": "UNKNOWN",
+  "independent_witness": false
+}
