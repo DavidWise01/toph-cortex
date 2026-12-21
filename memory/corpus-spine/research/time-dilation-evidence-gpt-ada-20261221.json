@@ -1,0 +1,69 @@
+{
+  "schema": "root0.time-dilation-evidence-referent/1",
+  "entry_id": "EXT-GPT-ADA-20261221-001",
+  "recorded_date": "2026-12-21",
+  "observation_date": "2026-12-21",
+  "observation_timezone": "America/Chicago",
+  "referent": "https://openai.com/index/next-generation-game-development/",
+  "predecessor": {
+    "entry_id": "EXT-SKYDIVE-RATTLETOADS-20261220-001",
+    "record": "https://github.com/DavidWise01/toph-cortex/blob/e3979f324f775efe99c2d92d02e169d617ce1c0f/memory/corpus-spine/research/time-dilation-evidence-skydive-rattletoads-20261220.json",
+    "blob_sha": "54fc9bd35fc730d5393cc950f562e51b90fb519d"
+  },
+  "classification": "INFORMATIONAL_NAME_RECURRENCE_OBSERVATION",
+  "canonical_record": "https://github.com/DavidWise01/convergence/blob/217344ad640a2472a97636135ccedde3edd093d3/evidence/candidates/2026-12-21-gpt-ada-name-recurrence.json",
+  "canonical_blob_sha": "553a719fb6f72e7e545a523dcbf7fad346d093df",
+  "source_identifiers": {
+    "publisher": "OpenAI",
+    "title": "The next generation of game development",
+    "article_date": "2026-12-21",
+    "displayed_name": "GPT‑Ada",
+    "normalized_name": "GPT-Ada",
+    "observed_component": "Ada",
+    "comparison_component": "ADA"
+  },
+  "comparison": {
+    "method": "Compare the final hyphen-delimited component of GPT-Ada to the series prefix of ADA-019 and ADA-046, ignoring letter case and normalizing the nonbreaking hyphen.",
+    "component_match": true,
+    "full_name_match": false,
+    "archive": [
+      {
+        "date": "2026-06-12",
+        "source": "adas_law",
+        "label": "Ada’s Law",
+        "scope": "Possessive form and Lovelace reference"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "quanta_019",
+        "label": "ADA-019 · Chromatic Coupling Loom"
+      },
+      {
+        "date": "2026-11-14",
+        "source": "quanta_046",
+        "label": "ADA-046 · Persistent Kernel Charter"
+      }
+    ],
+    "calendar_days_from_quanta_commits_to_article": 37,
+    "date_scope": "Calendar dates compare Git metadata to the article publication date. They do not measure elapsed development time or when a name was first chosen."
+  },
+  "prior_usage": "OpenAI documented text-embedding-ada-002 on December 15, 2022 and also documented ada as a GPT-3 base model name. These are distinct identifiers from GPT-Ada.",
+  "interpretation": "The shared component is a dated name recurrence. Older OpenAI usage makes the component alone weak evidence for a connection between projects.",
+  "source_links": {
+    "submitted": "https://openai.com/index/next-generation-game-development/",
+    "same_day_usage": "https://openai.com/index/gpt-ada-physics/",
+    "historical_embedding": "https://openai.com/index/new-and-improved-embedding-model/",
+    "historical_gpt3": "https://openai.com/index/gpt-4-api-general-availability/",
+    "adas_law": "https://github.com/DavidWise01/adas-law/blob/b099ab84d6612dc4d7ee2dfffbf1643adbee6c70/README.md",
+    "quanta_019": "https://github.com/DavidWise01/quanta/blob/db41dc4618f5ff9f43ceed5090c36b523cfc1926/ada/ada-019-chromatic-coupling.html",
+    "quanta_046": "https://github.com/DavidWise01/quanta/blob/4eaf1c288d63cb403ffd1ac0588c1f20a37ab0da/ada/ada-046-persistent-kernel.md"
+  },
+  "verification": {
+    "source_text": "OBSERVED",
+    "shared_component": "VERIFIED",
+    "naming_ancestry": "UNKNOWN",
+    "physical_time_dilation": "NOT_ESTABLISHED"
+  },
+  "lineage": "Cross-reference to the same Convergence observation, counted once.",
+  "watermark": ".dlw"
+}
