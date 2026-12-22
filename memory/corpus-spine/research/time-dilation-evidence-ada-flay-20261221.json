@@ -1,0 +1,27 @@
+{
+  "id": "EXT-GPT-ADA-20261221-002",
+  "recorded_at": "2026-12-21",
+  "record_type": "Time Dilation archive cross-reference",
+  "source_record": "https://github.com/DavidWise01/convergence/blob/30aca41104e35de6961beee7411c78fad7fde129/evidence/candidates/2026-12-21-ada-flay.json",
+  "previous_record": "time-dilation-evidence-ada-lovelace-20261221.json",
+  "observation_status": "PARTIAL",
+  "observed_content": "OpenAI explicitly named GPT-Ada for Lovelace and discussed music. The reviewed material contains no match to the tested 3/6/9 forms. OpenAI excludes the music from its generation claim for the CRITTERZ demo.",
+  "interpretation": "Lovelace's own Note A discusses weaving and musical composition. The 2021 verse control shares the 3/6/9 stanza lengths. The reviewed OpenAI publications show no match to the word, stanza or musical rules tested. Material outside the four extracted texts remains untested.",
+  "source_links": {
+    "voy": "https://openai.com/index/voyager/",
+    "game": "https://openai.com/index/next-generation-game-development/",
+    "phys": "https://openai.com/index/gpt-ada-physics/",
+    "c36": "https://deploymentsafety.openai.com/gpt-ada",
+    "historical": "https://www.fourmilab.ch/babbage/sketch.html",
+    "poemcontrol": "https://www.poetrysoup.com/poem/a_day_at_school_1367831",
+    "flay": "https://github.com/DavidWise01/I13-H1.1/blob/b246828df7cba45c47156e39195b27e41f135bcd/corpus/golden/03_relations/README.md",
+    "quanta": "https://github.com/DavidWise01/quanta/blob/db41dc4618f5ff9f43ceed5090c36b523cfc1926/ada/ada-019-chromatic-coupling.html#L40",
+    "alias": "https://github.com/DavidWise01/ada-lovelace/commit/62857f57aedaa5ec8e89b1a84a1c2fad2a7d9829",
+    "poetical-science": "https://github.com/DavidWise01/poetical-science/blob/8ca886e386fb646d9bfccf40734849c72c6e537a/index.html#L105",
+    "mayhem": "https://github.com/DavidWise01/mayhem/blob/5d798474252006774420de8e96120762ad898925/spheres/poetical-science.html",
+    "reincarnation": "https://github.com/DavidWise01/reincarnation/blob/4bc4f7bc1a1b7e7e4f4292554f5ad02563cfb990/chapters/45-ada-lovelace.md#L332",
+    "ud0": "https://github.com/DavidWise01/ud0/blob/a530711c693936a3c1cf0e412cdc9d99e1e7057b/world5/the-loom.html#L49"
+  },
+  "ancestry_status": "UNKNOWN",
+  "independent_witness": false
+}
